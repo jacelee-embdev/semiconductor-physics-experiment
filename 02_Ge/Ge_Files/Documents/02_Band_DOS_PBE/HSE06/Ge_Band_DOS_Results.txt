@@ -1,0 +1,18 @@
+Germanium band structure and total DOS
+CASTEP 8.0; diamond cubic. Optimized a = 5.7380344830 angstrom.
+Energy reference: highest sampled fourth band (four spin-degenerate occupied bands for 8 valence electrons).
+
+PBE | sampled gap 0.000000 eV | VBM Gamma | lowest sampled conduction point Gamma | L 0.087935, Gamma 0.000000, X 0.737130 eV
+PBE uses Ge_00PBE.usp and 550 eV, SCF grid 10x10x10, L-Gamma-X path with 121 points. PBE band edges touch at Gamma.
+PBE total DOS uses a separate 20x20x20 grid, k-point weights and Gaussian broadening sigma = 0.08 eV.
+DOS is in states/eV per two-atom primitive cell, including spin degeneracy.
+
+HSE06 optimized cell | sampled gap 0.816904 eV | VBM Gamma | lowest sampled conduction point L | L 0.816904, Gamma 0.908859, X 1.199630 eV
+Deviation of the minimum sampled HSE06 gap from 0.6643 eV: +22.97%.
+HSE06 uses Ge_00PBE_OP.recpot, 550 eV, SCF grid 4x4x4, L-Gamma-X path with 61 points in eight batches using the same SCF checkpoint, no explicit spin-orbit splitting.
+These are static-lattice results. The textbook gap is for 300 K. The HSE06 SCF mesh was not convergence-tested.
+
+Reference: Liu et al., Semiconductor Physics, 8th ed., Figure 1-26 (left), Table B-1.
+Reproduce HSE06: RunCASTEP Ge_SCF, then copy Ge_SCF.check as Ge_Band.check and run RunCASTEP Ge_Band in each segment folder using the same pseudopotential.
+
+300 K indirect gap from post-processing, 6x6x6 Gamma-centered grid: 0.6479 eV. See Gap_Convergence for band edges and calculation notes.

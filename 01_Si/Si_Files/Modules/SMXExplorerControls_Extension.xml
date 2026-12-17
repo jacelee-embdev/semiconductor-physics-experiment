@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="latin1"?>
+<EXTENSION VERSION="8.0">
+<LOGICS>
+<LOGICITEM NAME="ProjectExplorer">
+	<STATE NAME="Project Explorer State" VERSION="8.0">
+	<PROPERTIES>
+	<PROPERTY NAME="SortBy">
+	<VALUE>2</VALUE>
+	</PROPERTY>
+	</PROPERTIES>
+	</STATE>
+</LOGICITEM>
+</LOGICS>
+</EXTENSION>

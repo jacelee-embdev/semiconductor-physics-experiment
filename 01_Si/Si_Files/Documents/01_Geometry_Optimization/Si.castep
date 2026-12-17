@@ -1,0 +1,780 @@
+ Job started on host LiZhiqiu
+ at Fri Nov 27 20:42:36 2026
+
+ +-------------------------------------------------+
+ |                                                 |
+ |      CCC   AA    SSS  TTTTT  EEEEE  PPPP        |
+ |     C     A  A  S       T    E      P   P       |
+ |     C     AAAA   SS     T    EEE    PPPP        |
+ |     C     A  A     S    T    E      P           |
+ |      CCC  A  A  SSS     T    EEEEE  P           |
+ |                                                 |
+ +-------------------------------------------------+
+ |                                                 |
+ | Welcome to Materials Studio CASTEP version 8.0  |
+ | Ab Initio Total Energy Program                  |
+ |                                                 |
+ | Authors:                                        |
+ | M. Segall, M. Probert, C. Pickard, P. Hasnip,   |
+ | S. Clark, K. Refson, J. R. Yates, M. Payne      |
+ |                                                 |
+ | Contributors:                                   |
+ | P. Lindan, P. Haynes, J. White, V. Milman,      |
+ | N. Govind, M. Gibson, P. Tulip, V. Cocula,      |
+ | B. Montanari, D. Quigley, M. Glover,            |
+ | L. Bernasconi, A. Perlov, M. Plummer,           |
+ | E. McNellis, J. Meyer, J. Gale, D. Jochym       |
+ | J. Aarons, B. Walker, R. Gillen, D. Jones       |
+ | T. Green                                        |
+ |                                                 |
+ | Copyright (c) 2000 - 2014                       |
+ |                                                 |
+ | Please cite                                     |
+ |                                                 |
+ |     "First principles methods using CASTEP"     |
+ |                                                 |
+ |         Zeitschrift fuer Kristallographie       |
+ |           220(5-6) pp. 567-570 (2005)           |
+ |                                                 |
+ | S. J. Clark, M. D. Segall, C. J. Pickard,       |
+ | P. J. Hasnip, M. J. Probert, K. Refson,         |
+ | M. C. Payne                                     |
+ |                                                 |
+ |       in all publications arising from          |
+ |              your use of CASTEP                 |
+ |                                                 |
+ +-------------------------------------------------+
+ 
+ 
+ This version was compiled for x86_64-windows-msvc2008 on Dec 04 2014
+ Code version:    6546
+ Intel(R) Math Kernel Library Version 11.1.2 
+ Fundamental constants values: CODATA 2010
+ 
+License checkout of MS_castep successful
+ 
+ 
+ Pseudo atomic calculation performed for Si 3s2 3p2
+ 
+ Converged in 16 iterations to a total energy of -101.7835 eV
+ 
+ Calculation not parallelised.
+
+ ************************************ Title ************************************
+ CASTEP calculation from Materials Studio
+
+ ***************************** General Parameters ******************************
+  
+ output verbosity                               : normal  (1)
+ write checkpoint data to                       : Si.check
+ type of calculation                            : geometry optimization
+ stress calculation                             : on
+ density difference calculation                 : off
+ electron localisation func (ELF) calculation   : off
+ Hirshfeld analysis                             : on
+ unlimited duration calculation
+ timing information                             : on
+ memory usage estimate                          : on
+ write final potential to formatted file        : off
+ write final density to formatted file          : off
+ write BibTeX reference list                    : on
+ checkpoint writing                             : both castep_bin and check files
+  
+ output         length unit                     : A
+ output           mass unit                     : amu
+ output           time unit                     : ps
+ output         charge unit                     : e
+ output           spin unit                     : hbar/2
+ output         energy unit                     : eV
+ output          force unit                     : eV/A
+ output       velocity unit                     : A/ps
+ output       pressure unit                     : GPa
+ output     inv_length unit                     : 1/A
+ output      frequency unit                     : cm-1
+ output force constant unit                     : eV/A**2
+ output         volume unit                     : A**3
+ output   IR intensity unit                     : (D/A)**2/amu
+ output         dipole unit                     : D
+ output         efield unit                     : eV/A/e
+ output        entropy unit                     : J/mol/K
+  
+ wavefunctions paging                           : none
+ random number generator seed                   : randomised (204309987)
+ data distribution                              : optimal for this architecture
+ optimization strategy                          : balance speed and memory
+
+ *********************** Exchange-Correlation Parameters ***********************
+  
+ using functional                               : Perdew Burke Ernzerhof
+ Divergence correction                          : off
+ relativistic treatment                         : Koelling-Harmon
+ DFT+D: Semi-empirical dispersion correction    : off
+
+ ************************* Pseudopotential Parameters **************************
+  
+ pseudopotential representation                 : reciprocal space
+ <beta|phi> representation                      : reciprocal space
+
+ **************************** Basis Set Parameters *****************************
+  
+ plane wave basis set cut-off                   :   150.0000   eV
+ size of standard grid                          :     1.7500
+ size of   fine   grid                          :     2.1000
+ size of   fine   gmax                          :    13.1766   1/A
+ largest prime factor in FFT                    :          5
+ finite basis set correction                    : automatic
+ number of sample energies                      :          3
+           sample  spacing                      :     5.0000   eV
+
+ **************************** Electronic Parameters ****************************
+  
+ number of  electrons                           :  8.000    
+ net charge of system                           :  0.000    
+ net spin   of system                           :  0.000    
+ number of  up  spins                           :  4.000    
+ number of down spins                           :  4.000    
+ treating system as non-spin-polarized
+ number of bands                                :          8
+
+ ********************* Electronic Minimization Parameters **********************
+  
+ Method: Treating system as metallic with density mixing treatment of electrons,
+         and number of  SD  steps               :          1
+         and number of  CG  steps               :          4
+  
+ total energy / atom convergence tol.           : 0.1000E-05   eV
+ eigen-energy convergence tolerance             : 0.2500E-06   eV
+ max force / atom convergence tol.              : ignored
+ convergence tolerance window                   :          3   cycles
+ max. number of SCF cycles                      :        100
+ number of fixed-spin iterations                :         10
+ smearing scheme                                : Gaussian
+ smearing width                                 : 0.1000       eV
+ Fermi energy convergence tolerance             : 0.2721E-13   eV
+ periodic dipole correction                     : NONE
+
+ ************************** Density Mixing Parameters **************************
+  
+ density-mixing scheme                          : Pulay
+ max. length of mixing history                  :         20
+ charge density mixing amplitude                : 0.5000    
+ cut-off energy for mixing                      :  150.0       eV
+ charge density mixing g-vector                 :  1.500       1/A
+
+ *********************** Population Analysis Parameters ************************
+  
+ Population analysis with cutoff                :  3.000       A
+
+ ********************** Geometry Optimization Parameters ***********************
+  
+ optimization method                            : BFGS
+ variable cell method                           : fixed basis quality
+ max. number of steps                           :        100
+ estimated bulk modulus                         :  500.0       GPa
+ estimated <frequency>                          :  1668.       cm-1
+ geom line minimiser                            : on
+ with line minimiser tolerance                  :     0.4000
+ total energy convergence tolerance             : 0.1000E-04   eV/atom
+        max ionic |force| tolerance             : 0.3000E-01   eV/A
+ max ionic |displacement| tolerance             : 0.1000E-02   A
+   max |stress component| tolerance             : 0.5000E-01   GPa
+ convergence tolerance window                   :          2   steps
+ backup results every                           :          5   steps
+
+ *******************************************************************************
+  
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)                      Reciprocal Lattice(1/A)
+   0.0000000   2.7153500   2.7153500       -1.1569752   1.1569752   1.1569752
+   2.7153500   0.0000000   2.7153500        1.1569752  -1.1569752   1.1569752
+   2.7153500   2.7153500  -0.0000000        1.1569752   1.1569752  -1.1569752
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    3.840085          alpha =   60.000000
+                    b =    3.840085          beta  =   60.000000
+                    c =    3.840085          gamma =   60.000000
+ 
+                       Current cell volume =   40.041233       A**3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+                         Total number of ions in cell =    2
+                      Total number of species in cell =    1
+                        Max number of any one species =    2
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element    Atom        Fractional coordinates of atoms  x
+            x            Number           u          v          w      x
+            x----------------------------------------------------------x
+            x  Si           1         0.000000   0.000000   0.000000   x 
+            x  Si           2         0.250000   1.250000   0.250000   x 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+                         No user defined ionic velocities
+ 
+                           -------------------------------
+                                   Details of Species
+                           -------------------------------
+ 
+                               Mass of species in AMU
+                                    Si   28.0849991
+ 
+                          Electric Quadrupole Moment (Barn)
+                                    Si    1.0000000 No Isotope Defined
+ 
+                          Files used for pseudopotentials:
+                                    Si Si_00PBE.usp
+ 
+                           -------------------------------
+                              k-Points For BZ Sampling
+                           -------------------------------
+                       MP grid size for SCF calculation is  8  8  8
+                            with an offset of   0.000  0.000  0.000
+                       Number of kpoints used =            60
+ 
+                           -------------------------------
+                               Symmetry and Constraints
+                           -------------------------------
+ 
+                      Maximum deviation from symmetry = 0.200000E-14     ANG
+ 
+                      Number of symmetry operations   =          48
+         There are no ionic constraints specified or generated for this cell
+                      Point group of crystal =    32: Oh, m-3m, 4/m -3 2/m
+                      Space group of crystal =   227: Fd-3m, F 4d 2 3 -1d
+ 
+             Set iprint > 1 for details on symmetry rotations/translations
+ 
+                         Centre of mass is NOT constrained
+ 
+                         Number of cell constraints= 5
+                         Cell constraints are:  1 1 1 0 0 0
+ 
+                         External pressure/stress (GPa)
+                          0.00000   0.00000   0.00000
+                                    0.00000   0.00000
+                                              0.00000
+  
++---------------- MEMORY AND SCRATCH DISK ESTIMATES PER PROCESS --------------+
+|                                                     Memory          Disk    |
+| Model and support data                               17.0 MB         1.7 MB |
+| Electronic energy minimisation requirements           3.4 MB         0.0 MB |
+|                                               ----------------------------- |
+| Approx. total storage required per process           20.4 MB         1.7 MB |
+|                                                                             |
+| Requirements will fluctuate during execution and may exceed these estimates |
++-----------------------------------------------------------------------------+
+Calculating finite basis set correction with  3 cut-off energies.
+Calculating total energy with cut-off of  140.000eV.
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy           Fermi           Energy gain       Timer   <-- SCF
+                               energy          per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial   1.00281636E+002  0.00000000E+000                         0.12  <-- SCF
+      1  -1.91888821E+002  8.85250436E+000   1.46085229E+002       0.20  <-- SCF
+      2  -2.13671904E+002  6.01181703E+000   1.08915412E+001       0.30  <-- SCF
+      3  -2.14530754E+002  6.12476534E+000   4.29425202E-001       0.38  <-- SCF
+      4  -2.14423236E+002  6.22834116E+000  -5.37592337E-002       0.47  <-- SCF
+      5  -2.14375703E+002  6.44382187E+000  -2.37666090E-002       0.56  <-- SCF
+      6  -2.14379066E+002  6.46272075E+000   1.68191877E-003       0.66  <-- SCF
+      7  -2.14379093E+002  6.46884841E+000   1.34211486E-005       0.75  <-- SCF
+      8  -2.14379106E+002  6.46927451E+000   6.17833961E-006       0.83  <-- SCF
+      9  -2.14379106E+002  6.46890055E+000   1.70225741E-007       0.89  <-- SCF
+     10  -2.14379106E+002  6.46900740E+000  -1.14637788E-008       0.94  <-- SCF
+     11  -2.14379106E+002  6.46903707E+000   2.69206395E-009       1.00  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy, E             =  -214.3791058949     eV
+Final free energy (E-TS)    =  -214.3791058949     eV
+(energies not corrected for finite basis set)
+ 
+NB est. 0K energy (E-0.5TS)      =  -214.3791058949     eV
+ 
+Calculating total energy with cut-off of  145.000eV.
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy           Fermi           Energy gain       Timer   <-- SCF
+                               energy          per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -2.14386684E+002  0.00000000E+000                         1.02  <-- SCF
+      1  -2.14411290E+002  6.46624921E+000   1.23027477E-002       1.09  <-- SCF
+      2  -2.14411336E+002  6.46622231E+000   2.33147936E-005       1.20  <-- SCF
+      3  -2.14411346E+002  6.46665669E+000   4.77267191E-006       1.28  <-- SCF
+      4  -2.14411355E+002  6.46728675E+000   4.76184017E-006       1.33  <-- SCF
+      5  -2.14411356E+002  6.46722009E+000   3.06338954E-007       1.41  <-- SCF
+      6  -2.14411356E+002  6.46725124E+000  -9.01739674E-008       1.45  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy, E             =  -214.4113558091     eV
+Final free energy (E-TS)    =  -214.4113558091     eV
+(energies not corrected for finite basis set)
+ 
+NB est. 0K energy (E-0.5TS)      =  -214.4113558091     eV
+ 
+Calculating total energy with cut-off of  150.000eV.
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy           Fermi           Energy gain       Timer   <-- SCF
+                               energy          per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -2.14418915E+002  0.00000000E+000                         1.48  <-- SCF
+      1  -2.14441255E+002  6.46153372E+000   1.11698826E-002       1.56  <-- SCF
+      2  -2.14441301E+002  6.46152130E+000   2.33291935E-005       1.66  <-- SCF
+      3  -2.14441311E+002  6.46193414E+000   4.70782018E-006       1.72  <-- SCF
+      4  -2.14441320E+002  6.46252903E+000   4.75885990E-006       1.80  <-- SCF
+      5  -2.14441321E+002  6.46246708E+000   2.46048825E-007       1.83  <-- SCF
+      6  -2.14441321E+002  6.46249702E+000  -8.26081794E-008       1.88  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy, E             =  -214.4413205203     eV
+Final free energy (E-TS)    =  -214.4413205203     eV
+(energies not corrected for finite basis set)
+ 
+NB est. 0K energy (E-0.5TS)      =  -214.4413205203     eV
+ 
+ For future reference: finite basis dEtot/dlog(Ecut) =      -0.913956eV
+ Total energy corrected for finite basis set =    -214.441287 eV
+ 
++---------------- MEMORY AND SCRATCH DISK ESTIMATES PER PROCESS --------------+
+|                                                     Memory          Disk    |
+| Model and support data                               17.0 MB         1.7 MB |
+| Electronic energy minimisation requirements           3.4 MB         0.0 MB |
+| Geometry minimisation requirements                    5.0 MB         0.0 MB |
+|                                               ----------------------------- |
+| Approx. total storage required per process           25.4 MB         1.7 MB |
+|                                                                             |
+| Requirements will fluctuate during execution and may exceed these estimates |
++-----------------------------------------------------------------------------+
+ 
+ 
+ ***************** Stress Tensor *****************
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -3.041311      0.000000      0.000000  *
+ *  y      0.000000     -3.041311      0.000000  *
+ *  z      0.000000      0.000000     -3.041311  *
+ *                                               *
+ *  Pressure:    3.0413                          *
+ *                                               *
+ *************************************************
+ BFGS: finished iteration     0 with enthalpy= -2.14441287E+002 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ |  dE/ion   |   0.000000E+000 |   1.000000E-005 |         eV | No  | <-- BFGS
+ |   Smax    |   3.041311E+000 |   5.000000E-002 |        GPa | No  | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+  
+
+================================================================================
+ Starting BFGS iteration          1 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |    Step    |   lambda    |   F.delta   |    enthalpy     | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |  previous  |    0.000000 |    0.000170 |     -214.441287 | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+  
+
+--------------------------------------------------------------------------------
+ BFGS: starting iteration         1 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+  -0.0000000   2.7208555   2.7208555       -1.1546341   1.1546341   1.1546341
+   2.7208555  -0.0000000   2.7208555        1.1546341  -1.1546341   1.1546341
+   2.7208555   2.7208555  -0.0000000        1.1546341   1.1546341  -1.1546341
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    3.847871          alpha =   60.000000
+                    b =    3.847871          beta  =   60.000000
+                    c =    3.847871          gamma =   60.000000
+ 
+                Current cell volume =   40.285283 A**3
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy           Fermi           Energy gain       Timer   <-- SCF
+                               energy          per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -2.14448786E+002  0.00000000E+000                         1.92  <-- SCF
+      1  -2.14444990E+002  6.39615526E+000  -1.89789173E-003       2.03  <-- SCF
+      2  -2.14444997E+002  6.39615325E+000   3.71137721E-006       2.12  <-- SCF
+      3  -2.14444870E+002  6.39994654E+000  -6.38604572E-005       2.20  <-- SCF
+      4  -2.14444845E+002  6.40494914E+000  -1.21700777E-005       2.28  <-- SCF
+      5  -2.14444851E+002  6.40530062E+000   2.74786310E-006       2.34  <-- SCF
+      6  -2.14444851E+002  6.40540936E+000  -2.29833265E-008       2.39  <-- SCF
+      7  -2.14444851E+002  6.40541121E+000  -4.48527359E-008       2.44  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy, E             =  -214.4448507963     eV
+Final free energy (E-TS)    =  -214.4448507963     eV
+(energies not corrected for finite basis set)
+ 
+NB est. 0K energy (E-0.5TS)      =  -214.4448507963     eV
+ 
+ 
+ ***************** Stress Tensor *****************
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -2.453673      0.000000      0.000000  *
+ *  y      0.000000     -2.453673      0.000000  *
+ *  z      0.000000      0.000000     -2.453673  *
+ *                                               *
+ *  Pressure:    2.4537                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |    Step    |   lambda    |   F.delta   |    enthalpy     | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |  previous  |    0.000000 |    0.000170 |     -214.441287 | <-- min BFGS
+ | trial step |    1.000000 |    0.000138 |     -214.445146 | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+  
+
+--------------------------------------------------------------------------------
+ BFGS: improving iteration         1 with line minimization (lambda=  5.264714)
+--------------------------------------------------------------------------------
+ 
++---------------- MEMORY AND SCRATCH DISK ESTIMATES PER PROCESS --------------+
+|                                                     Memory          Disk    |
+| Model and support data                               17.1 MB         1.7 MB |
+| Electronic energy minimisation requirements           3.5 MB         0.0 MB |
+| Geometry minimisation requirements                    5.1 MB         0.0 MB |
+|                                               ----------------------------- |
+| Approx. total storage required per process           25.8 MB         1.7 MB |
+|                                                                             |
+| Requirements will fluctuate during execution and may exceed these estimates |
++-----------------------------------------------------------------------------+
+ 
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+  -0.0000000   2.7443348   2.7443348       -1.1447556   1.1447556   1.1447556
+   2.7443348  -0.0000000   2.7443348        1.1447556  -1.1447556   1.1447556
+   2.7443348   2.7443348  -0.0000000        1.1447556   1.1447556  -1.1447556
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    3.881075          alpha =   60.000000
+                    b =    3.881075          beta  =   60.000000
+                    c =    3.881075          gamma =   60.000000
+ 
+                Current cell volume =   41.337220 A**3
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy           Fermi           Energy gain       Timer   <-- SCF
+                               energy          per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -2.14433336E+002  0.00000000E+000                         2.48  <-- SCF
+      1  -2.14452859E+002  6.12604977E+000   9.76152667E-003       2.55  <-- SCF
+      2  -2.14452937E+002  6.12601008E+000   3.88804241E-005       2.64  <-- SCF
+      3  -2.14450976E+002  6.14204308E+000  -9.80202217E-004       2.75  <-- SCF
+      4  -2.14450272E+002  6.16366663E+000  -3.51964055E-004       2.84  <-- SCF
+      5  -2.14450317E+002  6.16503253E+000   2.24495291E-005       2.94  <-- SCF
+      6  -2.14450318E+002  6.16567274E+000   2.18472118E-007       3.02  <-- SCF
+      7  -2.14450317E+002  6.16566435E+000  -2.55530866E-007       3.09  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy, E             =  -214.4503173050     eV
+Final free energy (E-TS)    =  -214.4503173050     eV
+(energies not corrected for finite basis set)
+ 
+NB est. 0K energy (E-0.5TS)      =  -214.4503173050     eV
+ 
+ 
+ ***************** Stress Tensor *****************
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.113497      0.000000      0.000000  *
+ *  y      0.000000     -0.113497      0.000000  *
+ *  z      0.000000      0.000000     -0.113497  *
+ *                                               *
+ *  Pressure:    0.1135                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |    Step    |   lambda    |   F.delta   |    enthalpy     | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |  previous  |    0.000000 |    0.000170 |     -214.441287 | <-- min BFGS
+ | trial step |    1.000000 |    0.000138 |     -214.445146 | <-- min BFGS
+ |  line step |    5.264714 |  6.477E-006 |     -214.451354 | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+  
+ BFGS: finished iteration     1 with enthalpy= -2.14451354E+002 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ |  dE/ion   |   5.033610E-003 |   1.000000E-005 |         eV | No  | <-- BFGS
+ |   Smax    |   1.134966E-001 |   5.000000E-002 |        GPa | No  | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+  
+
+================================================================================
+ Starting BFGS iteration          2 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |    Step    |   lambda    |   F.delta   |    enthalpy     | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |  previous  |    0.000000 |  1.351E-006 |     -214.451354 | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+  
+
+--------------------------------------------------------------------------------
+ BFGS: starting iteration         2 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+  -0.0000000   2.7454835   2.7454835       -1.1442767   1.1442767   1.1442767
+   2.7454835  -0.0000000   2.7454835        1.1442767  -1.1442767   1.1442767
+   2.7454835   2.7454835  -0.0000000        1.1442767   1.1442767  -1.1442767
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    3.882700          alpha =   60.000000
+                    b =    3.882700          beta  =   60.000000
+                    c =    3.882700          gamma =   60.000000
+ 
+                Current cell volume =   41.389148 A**3
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy           Fermi           Energy gain       Timer   <-- SCF
+                               energy          per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -2.14458906E+002  0.00000000E+000                         3.16  <-- SCF
+      1  -2.14451249E+002  6.15212599E+000  -3.82849811E-003       3.28  <-- SCF
+      2  -2.14451251E+002  6.15212598E+000   9.98466573E-007       3.38  <-- SCF
+      3  -2.14451240E+002  6.15293182E+000  -5.52444253E-006       3.45  <-- SCF
+      4  -2.14451242E+002  6.15401681E+000   1.22000328E-006       3.53  <-- SCF
+      5  -2.14451244E+002  6.15405935E+000   5.29993634E-007       3.61  <-- SCF
+      6  -2.14451244E+002  6.15410309E+000  -1.05736264E-008       3.70  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy, E             =  -214.4512435184     eV
+Final free energy (E-TS)    =  -214.4512435184     eV
+(energies not corrected for finite basis set)
+ 
+NB est. 0K energy (E-0.5TS)      =  -214.4512435184     eV
+ 
+ 
+ ***************** Stress Tensor *****************
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.009144     -0.000000      0.000000  *
+ *  y     -0.000000     -0.009144      0.000000  *
+ *  z      0.000000      0.000000     -0.009144  *
+ *                                               *
+ *  Pressure:    0.0091                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |    Step    |   lambda    |   F.delta   |    enthalpy     | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |  previous  |    0.000000 |  1.351E-006 |     -214.451354 | <-- min BFGS
+ | trial step |    1.000000 |  1.090E-007 |     -214.451274 | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+  
+ BFGS: finished iteration     2 with enthalpy= -2.14451274E+002 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ |  dE/ion   |   3.993236E-005 |   1.000000E-005 |         eV | No  | <-- BFGS
+ |   Smax    |   9.144000E-003 |   5.000000E-002 |        GPa | Yes | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+  
+
+================================================================================
+ Starting BFGS iteration          3 ...
+================================================================================
+  
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |    Step    |   lambda    |   F.delta   |    enthalpy     | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |  previous  |    0.000000 |  9.556E-009 |     -214.451274 | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+  
+
+--------------------------------------------------------------------------------
+ BFGS: starting iteration         3 with trial guess (lambda=  1.000000)
+--------------------------------------------------------------------------------
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+  -0.0000000   2.7455842   2.7455842       -1.1442347   1.1442347   1.1442347
+   2.7455842  -0.0000000   2.7455842        1.1442347  -1.1442347   1.1442347
+   2.7455842   2.7455842  -0.0000000        1.1442347   1.1442347  -1.1442347
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    3.882842          alpha =   60.000000
+                    b =    3.882842          beta  =   60.000000
+                    c =    3.882842          gamma =   60.000000
+ 
+                Current cell volume =   41.393705 A**3
+ 
+------------------------------------------------------------------------ <-- SCF
+SCF loop      Energy           Fermi           Energy gain       Timer   <-- SCF
+                               energy          per atom          (sec)   <-- SCF
+------------------------------------------------------------------------ <-- SCF
+Initial  -2.14460583E+002  0.00000000E+000                         3.75  <-- SCF
+      1  -2.14451174E+002  6.15292903E+000  -4.70453190E-003       3.84  <-- SCF
+      2  -2.14451174E+002  6.15292903E+000   4.91251461E-009       3.91  <-- SCF
+      3  -2.14451174E+002  6.15299685E+000  -2.64512123E-007       3.98  <-- SCF
+      4  -2.14451174E+002  6.15310182E+000   1.73553184E-007       4.06  <-- SCF
+------------------------------------------------------------------------ <-- SCF
+ 
+Final energy, E             =  -214.4511738583     eV
+Final free energy (E-TS)    =  -214.4511738583     eV
+(energies not corrected for finite basis set)
+ 
+NB est. 0K energy (E-0.5TS)      =  -214.4511738583     eV
+ 
+ 
+ ***************** Stress Tensor *****************
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.000035      0.000000     -0.000000  *
+ *  y      0.000000     -0.000035      0.000000  *
+ *  z     -0.000000      0.000000     -0.000035  *
+ *                                               *
+ *  Pressure:    0.0000                          *
+ *                                               *
+ *************************************************
+  
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |    Step    |   lambda    |   F.delta   |    enthalpy     | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+ |  previous  |    0.000000 |  9.556E-009 |     -214.451274 | <-- min BFGS
+ | trial step |    1.000000 |  3.692E-011 |     -214.451271 | <-- min BFGS
+ +------------+-------------+-------------+-----------------+ <-- min BFGS
+  
+ BFGS: finished iteration     3 with enthalpy= -2.14451271E+002 eV
+  
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ | Parameter |      value      |    tolerance    |    units   | OK? | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+ |  dE/ion   |   1.293376E-006 |   1.000000E-005 |         eV | Yes | <-- BFGS
+ |   Smax    |   3.532054E-005 |   5.000000E-002 |        GPa | Yes | <-- BFGS
+ +-----------+-----------------+-----------------+------------+-----+ <-- BFGS
+  
+ BFGS: Geometry optimization completed successfully.
+
+================================================================================
+ BFGS: Final Configuration:
+================================================================================
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)              Reciprocal Lattice(1/A)
+  -0.0000000   2.7455842   2.7455842       -1.1442347   1.1442347   1.1442347
+   2.7455842  -0.0000000   2.7455842        1.1442347  -1.1442347   1.1442347
+   2.7455842   2.7455842  -0.0000000        1.1442347   1.1442347  -1.1442347
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    3.882842          alpha =   60.000000
+                    b =    3.882842          beta  =   60.000000
+                    c =    3.882842          gamma =   60.000000
+ 
+                Current cell volume =   41.393705 A**3
+ 
+ BFGS: Final Enthalpy     = -2.14451271E+002 eV
+ BFGS: Final bulk modulus =      98.36084 GPa
+ 
+ ***************************** Symmetrised Forces *****************************
+ *                                                                            *
+ *                        Cartesian components (eV/A)                         *
+ * -------------------------------------------------------------------------- *
+ *                   x                    y                    z              *
+ *                                                                            *
+ * Si        1      0.00000              0.00000              0.00000         *
+ * Si        2      0.00000              0.00000              0.00000         *
+ *                                                                            *
+ ******************************************************************************
+ 
+ *********** Symmetrised Stress Tensor ***********
+ *                                               *
+ *          Cartesian components (GPa)           *
+ * --------------------------------------------- *
+ *             x             y             z     *
+ *                                               *
+ *  x     -0.000035      0.000000     -0.000000  *
+ *  y      0.000000     -0.000035      0.000000  *
+ *  z     -0.000000      0.000000     -0.000035  *
+ *                                               *
+ *  Pressure:    0.0000                          *
+ *                                               *
+ *************************************************
+ 
+ Pseudo atomic calculation performed for Si 3s2 3p2
+ 
+ Converged in 16 iterations to a total energy of -101.7835 eV
+ 
+Charge spilling parameter for spin component 1 = 0.83%
+ 
+     Atomic Populations (Mulliken)
+     -----------------------------
+Species   Ion     s      p      d      f     Total  Charge (e)
+==============================================================
+  Si       1     1.38   2.62   0.00   0.00   4.00     0.00
+  Si       2     1.38   2.62   0.00   0.00   4.00     0.00
+==============================================================
+ 
+            Bond              Population      Length (A)
+============================================================
+         Si 1 -- Si 2              2.92        2.37775
+============================================================
+ 
+ 
+     Hirshfeld Analysis
+     ------------------
+Species   Ion     Hirshfeld Charge (e)  Spin (hbar/2)
+===================================================
+  Si       1                -0.00        0.00
+  Si       2                 0.00        0.00
+===================================================
+ 
+
+Writing analysis data to Si.castep_bin
+
+Writing model to Si.check
+ 
+ A BibTeX formatted list of references used in this run has been written to 
+ Si.bib
+ 
+Initialisation time =      0.06 s
+Calculation time    =      4.03 s
+Finalisation time   =      0.06 s
+Total time          =      4.16 s

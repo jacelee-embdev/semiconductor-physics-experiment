@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="latin1"?>
+<!DOCTYPE XCD []>
+<XCD Version="8.0" NumCharts="1">
+  <CHART_2D>
+    <DATA_2D NumSeries="8">
+      <SERIES_2D UniqueID="0" Name="Band 11" NumPoints="31">
+        <POINT_2D XY="0.000000000,-12.062658677" />
+        <POINT_2D XY="0.030940105,-12.097504217" />
+        <POINT_2D XY="0.061880218,-12.196409171" />
+        <POINT_2D XY="0.092820323,-12.345378993" />
+        <POINT_2D XY="0.123760428,-12.527960864" />
+        <POINT_2D XY="0.154700541,-12.727683459" />
+        <POINT_2D XY="0.185640646,-12.932248321" />
+        <POINT_2D XY="0.216580751,-13.131792682" />
+        <POINT_2D XY="0.247520865,-13.319437503" />
+        <POINT_2D XY="0.278460969,-13.489946770" />
+        <POINT_2D XY="0.309401074,-13.639507352" />
+        <POINT_2D XY="0.340341188,-13.765120281" />
+        <POINT_2D XY="0.371281292,-13.864887563" />
+        <POINT_2D XY="0.402221397,-13.937201550" />
+        <POINT_2D XY="0.433161511,-13.981010794" />
+        <POINT_2D XY="0.464101615,-13.995681813" />
+        <POINT_2D XY="0.499828171,-13.976009341" />
+        <POINT_2D XY="0.535554737,-13.917239822" />
+        <POINT_2D XY="0.571281292,-13.820272863" />
+        <POINT_2D XY="0.607007848,-13.686381414" />
+        <POINT_2D XY="0.642734414,-13.517361426" />
+        <POINT_2D XY="0.678460969,-13.315531036" />
+        <POINT_2D XY="0.714187525,-13.083805946" />
+        <POINT_2D XY="0.749914091,-12.825966088" />
+        <POINT_2D XY="0.785640646,-12.547442040" />
+        <POINT_2D XY="0.821367201,-12.255092974" />
+        <POINT_2D XY="0.857093768,-11.960524004" />
+        <POINT_2D XY="0.892820323,-11.680264413" />
+        <POINT_2D XY="0.928546878,-11.439465141" />
+        <POINT_2D XY="0.964273445,-11.271425035" />
+        <POINT_2D XY="1.000000000,-11.210476156" />
+      </SERIES_2D>
+      <SERIES_2D UniqueID="1" Name="Band 12" NumPoints="31">
+        <POINT_2D XY="0.000000000,-6.963620411" />
+        <POINT_2D XY="0.030940105,-6.900062776" />
+        <POINT_2D XY="0.061880218,-6.715081677" />
+        <POINT_2D XY="0.092820323,-6.423090714" />
+        <POINT_2D XY="0.123760428,-6.042068720" />
+        <POINT_2D XY="0.154700541,-5.588728114" />
+        <POINT_2D XY="0.185640646,-5.077698824" />
+        <POINT_2D XY="0.216580751,-4.520676033" />
+        <POINT_2D XY="0.247520865,-3.927788363" />
+        <POINT_2D XY="0.278460969,-3.308114621" />
+        <POINT_2D XY="0.309401074,-2.671101783" />
+        <POINT_2D XY="0.340341188,-2.027691277" />
+        <POINT_2D XY="0.371281292,-1.394169660" />
+        <POINT_2D XY="0.402221397,-0.799899651" />
+        <POINT_2D XY="0.433161511,-0.324182034" />
+        <POINT_2D XY="0.464101615,-0.165696662" />
+        <POINT_2D XY="0.499828171,-0.392696495" />
+        <POINT_2D XY="0.535554737,-0.889569605" />
+        <POINT_2D XY="0.571281292,-1.475775247" />
+        <POINT_2D XY="0.607007848,-2.091230952" />
+        <POINT_2D XY="0.642734414,-2.714853339" />
+        <POINT_2D XY="0.678460969,-3.336690386" />
+        <POINT_2D XY="0.714187525,-3.950130272" />
+        <POINT_2D XY="0.749914091,-4.549148395" />
+        <POINT_2D XY="0.785640646,-5.127088034" />
+        <POINT_2D XY="0.821367201,-5.674979773" />
+        <POINT_2D XY="0.857093768,-6.180886246" />
+        <POINT_2D XY="0.892820323,-6.626806852" />
+        <POINT_2D XY="0.928546878,-6.986837710" />
+        <POINT_2D XY="0.964273445,-7.226574649" />
+        <POINT_2D XY="1.000000000,-7.311670640" />
+      </SERIES_2D>
+      <SERIES_2D UniqueID="2" Name="Band 13" NumPoints="31">
+        <POINT_2D XY="0.000000000,-1.373395399" />
+        <POINT_2D XY="0.030940105,-1.362818333" />
+        <POINT_2D XY="0.061880218,-1.331300473" />
+        <POINT_2D XY="0.092820323,-1.279353120" />
+        <POINT_2D XY="0.123760428,-1.207994525" />
+        <POINT_2D XY="0.154700541,-1.118552604" />
+        <POINT_2D XY="0.185640646,-1.013033378" />
+        <POINT_2D XY="0.216580751,-0.894075810" />
+        <POINT_2D XY="0.247520865,-0.765161052" />
+        <POINT_2D XY="0.278460969,-0.630664965" />
+        <POINT_2D XY="0.309401074,-0.496074728" />
+        <POINT_2D XY="0.340341188,-0.368077809" />
+        <POINT_2D XY="0.371281292,-0.254378841" />
+        <POINT_2D XY="0.402221397,-0.161233178" />
+        <POINT_2D XY="0.433161511,-0.083209154" />
+        <POINT_2D XY="0.464101615,-0.018968241" />
+        <POINT_2D XY="0.499828171,-0.076795158" />
+        <POINT_2D XY="0.535554737,-0.237872415" />
+        <POINT_2D XY="0.571281292,-0.475088491" />
+        <POINT_2D XY="0.607007848,-0.758153575" />
+        <POINT_2D XY="0.642734414,-1.061904756" />
+        <POINT_2D XY="0.678460969,-1.367889992" />
+        <POINT_2D XY="0.714187525,-1.662955298" />
+        <POINT_2D XY="0.749914091,-1.937741863" />
+        <POINT_2D XY="0.785640646,-2.185744260" />
+        <POINT_2D XY="0.821367201,-2.402029338" />
+        <POINT_2D XY="0.857093768,-2.583224244" />
+        <POINT_2D XY="0.892820323,-2.726558861" />
+        <POINT_2D XY="0.928546878,-2.830195058" />
+        <POINT_2D XY="0.964273445,-2.892850635" />
+        <POINT_2D XY="1.000000000,-2.913855376" />
+      </SERIES_2D>
+      <SERIES_2D UniqueID="3" Name="Band 14" NumPoints="31">
+        <POINT_2D XY="0.000000000,-1.306262732" />
+        <POINT_2D XY="0.030940105,-1.295667707" />
+        <POINT_2D XY="0.061880218,-1.264090526" />
+        <POINT_2D XY="0.092820323,-1.212028886" />
+        <POINT_2D XY="0.123760428,-1.140513009" />
+        <POINT_2D XY="0.154700541,-1.050871627" />
+        <POINT_2D XY="0.185640646,-0.945107500" />
+        <POINT_2D XY="0.216580751,-0.825847613" />
+        <POINT_2D XY="0.247520865,-0.696598699" />
+        <POINT_2D XY="0.278460969,-0.561777981" />
+        <POINT_2D XY="0.309401074,-0.426941480" />
+        <POINT_2D XY="0.340341188,-0.298969868" />
+        <POINT_2D XY="0.371281292,-0.186092956" />
+        <POINT_2D XY="0.402221397,-0.096606408" />
+        <POINT_2D XY="0.433161511,-0.038888336" />
+        <POINT_2D XY="0.464101615,0.000000000" />
+        <POINT_2D XY="0.499828171,-0.059601099" />
+        <POINT_2D XY="0.535554737,-0.222254984" />
+        <POINT_2D XY="0.571281292,-0.460868909" />
+        <POINT_2D XY="0.607007848,-0.745259732" />
+        <POINT_2D XY="0.642734414,-1.050206309" />
+        <POINT_2D XY="0.678460969,-1.357235373" />
+        <POINT_2D XY="0.714187525,-1.653198927" />
+        <POINT_2D XY="0.749914091,-1.928752037" />
+        <POINT_2D XY="0.785640646,-2.177391725" />
+        <POINT_2D XY="0.821367201,-2.394201438" />
+        <POINT_2D XY="0.857093768,-2.575812407" />
+        <POINT_2D XY="0.892820323,-2.719464580" />
+        <POINT_2D XY="0.928546878,-2.823326088" />
+        <POINT_2D XY="0.964273445,-2.886115545" />
+        <POINT_2D XY="1.000000000,-2.907169267" />
+      </SERIES_2D>
+      <SERIES_2D UniqueID="4" Name="Band 15" NumPoints="31">
+        <POINT_2D XY="0.000000000,2.160041201" />
+        <POINT_2D XY="0.030940105,2.167369227" />
+        <POINT_2D XY="0.061880218,2.189155479" />
+        <POINT_2D XY="0.092820323,2.224767565" />
+        <POINT_2D XY="0.123760428,2.272697700" />
+        <POINT_2D XY="0.154700541,2.331068301" />
+        <POINT_2D XY="0.185640646,2.396342430" />
+        <POINT_2D XY="0.216580751,2.462908556" />
+        <POINT_2D XY="0.247520865,2.521667190" />
+        <POINT_2D XY="0.278460969,2.558107046" />
+        <POINT_2D XY="0.309401074,2.550042952" />
+        <POINT_2D XY="0.340341188,2.467838442" />
+        <POINT_2D XY="0.371281292,2.284396420" />
+        <POINT_2D XY="0.402221397,2.001327253" />
+        <POINT_2D XY="0.433161511,1.684641140" />
+        <POINT_2D XY="0.464101615,1.520633217" />
+        <POINT_2D XY="0.499828171,1.739285685" />
+        <POINT_2D XY="0.535554737,2.203756837" />
+        <POINT_2D XY="0.571281292,2.720118198" />
+        <POINT_2D XY="0.607007848,3.197390130" />
+        <POINT_2D XY="0.642734414,3.532947611" />
+        <POINT_2D XY="0.678460969,3.584962176" />
+        <POINT_2D XY="0.714187525,3.459388159" />
+        <POINT_2D XY="0.749914091,3.308059926" />
+        <POINT_2D XY="0.785640646,3.174461271" />
+        <POINT_2D XY="0.821367201,3.072446057" />
+        <POINT_2D XY="0.857093768,3.007301182" />
+        <POINT_2D XY="0.892820323,2.981840304" />
+        <POINT_2D XY="0.928546878,2.996986978" />
+        <POINT_2D XY="0.964273445,3.050651369" />
+        <POINT_2D XY="1.000000000,3.108024128" />
+      </SERIES_2D>
+      <SERIES_2D UniqueID="5" Name="Band 16" NumPoints="31">
+        <POINT_2D XY="0.000000000,6.308157437" />
+        <POINT_2D XY="0.030940105,6.306966123" />
+        <POINT_2D XY="0.061880218,6.302037052" />
+        <POINT_2D XY="0.092820323,6.289892339" />
+        <POINT_2D XY="0.123760428,6.264653778" />
+        <POINT_2D XY="0.154700541,6.219122598" />
+        <POINT_2D XY="0.185640646,6.146346017" />
+        <POINT_2D XY="0.216580751,6.041536737" />
+        <POINT_2D XY="0.247520865,5.904626185" />
+        <POINT_2D XY="0.278460969,5.741249566" />
+        <POINT_2D XY="0.309401074,5.562497698" />
+        <POINT_2D XY="0.340341188,5.382499276" />
+        <POINT_2D XY="0.371281292,5.213422144" />
+        <POINT_2D XY="0.402221397,5.064389191" />
+        <POINT_2D XY="0.433161511,4.971204615" />
+        <POINT_2D XY="0.464101615,4.941865843" />
+        <POINT_2D XY="0.499828171,4.894424968" />
+        <POINT_2D XY="0.535554737,4.758325315" />
+        <POINT_2D XY="0.571281292,4.568419227" />
+        <POINT_2D XY="0.607007848,4.370641974" />
+        <POINT_2D XY="0.642734414,4.244067666" />
+        <POINT_2D XY="0.678460969,4.302213501" />
+        <POINT_2D XY="0.714187525,4.412008995" />
+        <POINT_2D XY="0.749914091,4.418817828" />
+        <POINT_2D XY="0.785640646,4.311163598" />
+        <POINT_2D XY="0.821367201,4.127528102" />
+        <POINT_2D XY="0.857093768,3.909780412" />
+        <POINT_2D XY="0.892820323,3.689181513" />
+        <POINT_2D XY="0.928546878,3.486325527" />
+        <POINT_2D XY="0.964273445,3.316012726" />
+        <POINT_2D XY="1.000000000,3.218878961" />
+      </SERIES_2D>
+      <SERIES_2D UniqueID="6" Name="Band 17" NumPoints="31">
+        <POINT_2D XY="0.000000000,6.322017013" />
+        <POINT_2D XY="0.030940105,6.320990871" />
+        <POINT_2D XY="0.061880218,6.316555960" />
+        <POINT_2D XY="0.092820323,6.305266228" />
+        <POINT_2D XY="0.123760428,6.281284833" />
+        <POINT_2D XY="0.154700541,6.237404024" />
+        <POINT_2D XY="0.185640646,6.166661494" />
+        <POINT_2D XY="0.216580751,6.064120827" />
+        <POINT_2D XY="0.247520865,5.929547733" />
+        <POINT_2D XY="0.278460969,5.768397550" />
+        <POINT_2D XY="0.309401074,5.591801912" />
+        <POINT_2D XY="0.340341188,5.414595922" />
+        <POINT_2D XY="0.371281292,5.253121107" />
+        <POINT_2D XY="0.402221397,5.122399785" />
+        <POINT_2D XY="0.433161511,5.034363875" />
+        <POINT_2D XY="0.464101615,5.006246350" />
+        <POINT_2D XY="0.499828171,5.084366158" />
+        <POINT_2D XY="0.535554737,5.314897485" />
+        <POINT_2D XY="0.571281292,5.667969575" />
+        <POINT_2D XY="0.607007848,6.111503470" />
+        <POINT_2D XY="0.642734414,6.618701124" />
+        <POINT_2D XY="0.678460969,7.169222026" />
+        <POINT_2D XY="0.714187525,7.747224796" />
+        <POINT_2D XY="0.749914091,8.341001462" />
+        <POINT_2D XY="0.785640646,8.939454677" />
+        <POINT_2D XY="0.821367201,9.530974431" />
+        <POINT_2D XY="0.857093768,10.099744105" />
+        <POINT_2D XY="0.892820323,10.622191836" />
+        <POINT_2D XY="0.928546878,11.061567015" />
+        <POINT_2D XY="0.964273445,11.364914107" />
+        <POINT_2D XY="1.000000000,11.474954776" />
+      </SERIES_2D>
+      <SERIES_2D UniqueID="7" Name="Band 18" NumPoints="31">
+        <POINT_2D XY="0.000000000,9.587380369" />
+        <POINT_2D XY="0.030940105,9.572844591" />
+        <POINT_2D XY="0.061880218,9.514729233" />
+        <POINT_2D XY="0.092820323,9.367775774" />
+        <POINT_2D XY="0.123760428,9.077350826" />
+        <POINT_2D XY="0.154700541,8.644517264" />
+        <POINT_2D XY="0.185640646,8.125408914" />
+        <POINT_2D XY="0.216580751,7.572035442" />
+        <POINT_2D XY="0.247520865,7.017336504" />
+        <POINT_2D XY="0.278460969,6.485297847" />
+        <POINT_2D XY="0.309401074,6.000641289" />
+        <POINT_2D XY="0.340341188,5.593557590" />
+        <POINT_2D XY="0.371281292,5.295451412" />
+        <POINT_2D XY="0.402221397,5.123654774" />
+        <POINT_2D XY="0.433161511,5.039729416" />
+        <POINT_2D XY="0.464101615,5.010634186" />
+        <POINT_2D XY="0.499828171,5.091453364" />
+        <POINT_2D XY="0.535554737,5.322429597" />
+        <POINT_2D XY="0.571281292,5.675329439" />
+        <POINT_2D XY="0.607007848,6.118861157" />
+        <POINT_2D XY="0.642734414,6.626429430" />
+        <POINT_2D XY="0.678460969,7.177726401" />
+        <POINT_2D XY="0.714187525,7.756848919" />
+        <POINT_2D XY="0.749914091,8.351919487" />
+        <POINT_2D XY="0.785640646,8.951614629" />
+        <POINT_2D XY="0.821367201,9.544113993" />
+        <POINT_2D XY="0.857093768,10.113413473" />
+        <POINT_2D XY="0.892820323,10.635727052" />
+        <POINT_2D XY="0.928546878,11.074355278" />
+        <POINT_2D XY="0.964273445,11.376681398" />
+        <POINT_2D XY="1.000000000,11.486218929" />
+      </SERIES_2D>
+    </DATA_2D>
+    <MARKERS_2D NumMarkers="0" />
+    <LINES Count="1">
+      <CONSTANT>
+        <Y Value="0" />
+      </CONSTANT>
+    </LINES>
+    <CARTESIAN_2D_PLOT PlotType="Line" Visible="1" BackgroundColor="255,255,255" ForegroundColor="0,0,0" Box="1">
+      <TITLE Visible="1" Text="GaAs / CASTEP HSE06 Band Structure\n Direct band gap at Gamma is 1.52063 eV">
+        <FONT />
+      </TITLE>
+      <LEGEND Visible="0" Heading="" />
+      <CARTESIAN_AXES_2D XVisible="1" YVisible="1" XReversed="0" YReversed="0" XLabel="L (0) - Gamma (0.464) - X (1)" YLabel="Energy relative to VBM (eV)" XOriginPos="Min" YOriginPos="Min" XTickPos="Value" YTickPos="Auto">
+        <AXIS_TICK_LABELS Axis="X" NumLabels="3">
+          <AXIS_TICK_LABEL Position="0.000000000" Text="L" />
+          <AXIS_TICK_LABEL Position="0.464101615" Text="G" />
+          <AXIS_TICK_LABEL Position="1.000000000" Text="X" />
+        </AXIS_TICK_LABELS>
+        <AXIS_LIMITS Axis="X" Default="0" Min="0" Max="1" />
+        <AXIS_LIMITS Axis="Y" Default="0" Min="-10" Max="6" />
+        <AXIS_X>
+          <FONT />
+        </AXIS_X>
+        <AXIS_Y>
+          <FONT />
+        </AXIS_Y>
+      </CARTESIAN_AXES_2D>
+      <CARTESIAN_GRID_2D XGrid="On" XDefaultSpaced="1" XSpacing="0" XLineWidth="1" XLineStyle="Solid" XLineColor="0,0,0" YGrid="Off" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="20,75,115" SymbolSize="2" SymbolShape="None" SymbolColor="20,75,115" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="20,75,115" SymbolSize="2" SymbolShape="None" SymbolColor="20,75,115" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="20,75,115" SymbolSize="2" SymbolShape="None" SymbolColor="20,75,115" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="20,75,115" SymbolSize="2" SymbolShape="None" SymbolColor="20,75,115" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="166,76,35" SymbolSize="2" SymbolShape="None" SymbolColor="166,76,35" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="166,76,35" SymbolSize="2" SymbolShape="None" SymbolColor="166,76,35" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="166,76,35" SymbolSize="2" SymbolShape="None" SymbolColor="166,76,35" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <CARTESIAN_GRAPH_2D_STYLE LineWidth="1" LineStyle="Solid" LineColor="166,76,35" SymbolSize="2" SymbolShape="None" SymbolColor="166,76,35" BarOrientation="Horizontal" BarWidth="0.5" BarColor="0,0,255" DendrogramCursorColor="0,0,255" DendrogramCursorWidth="1" DendrogramCursorPosition="0.5" />
+      <LINE_STYLE Width="1" Style="ShortDash" Color="0,0,0" />
+    </CARTESIAN_2D_PLOT>
+  </CHART_2D>
+</XCD>

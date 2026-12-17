@@ -1,0 +1,14 @@
+锗的有效质量与迁移率（最终对比表）
+
+电子纵向有效质量   1.551411 m₀
+电子横向有效质量   0.089830 m₀
+重空穴有效质量     0.307949 m₀
+轻空穴有效质量     0.043037 m₀
+电子迁移率        3766.715 cm²/(V·s)
+空穴迁移率        1453.093 cm²/(V·s)
+
+电子质量使用 HSE06 的 L_Longitudinal 和 L_Transverse 两组 CASTEP 本征值。
+空穴质量以文献 HSE06 方向曲率为输入，经 k·p 模型重建与积分。
+两项迁移率均按 300 K 输运模型计算。
+方法和来源见 Transport_Recheck/Ge_Transport_Recheck.md。
+复现命令为 python -B Transport_Recheck/transport_recheck.py（需 NumPy）。

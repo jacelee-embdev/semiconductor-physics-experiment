@@ -1,0 +1,9 @@
+Silicon indirect band gap refinement
+
+CASTEP 8.0, HSE06, optimized Si primitive cell (equivalent conventional a = 5.491168 angstrom).
+Norm-conserving PBE pseudopotential Si_00PBE_OP.recpot from the installed CASTEP library, 500 eV cutoff, EDFT SCF, 4x4x4 Monkhorst-Pack grid.
+Band structure along L-Gamma-X, 43 points. The structure and SCF grid were held fixed. The result is static-lattice and the HSE06 k-grid has not been convergence-tested.
+Valence band maximum: Gamma. Lowest sampled conduction state: (0.41666667, 0.00000000, 0.41666667) in fractional reciprocal coordinates, 83.33% of Gamma-X.
+HSE06 sampled gap: 1.132850 eV; deviation from textbook 300 K 1.1242 eV: +0.769%.
+Previous PBE result: 0.643805 eV; sampled PBE check at the same pseudopotential, cutoff, SCF grid and cell: 0.651899 eV (Gamma plus three points near the conduction valley).
+Reproduce with the installed Si_00PBE_OP.recpot and RunCASTEP Si_NC4_SCF Si_NC4_Band.

@@ -1,0 +1,372 @@
+ Job started on host LiZhiqiu
+ at Sat Nov 28 13:23:58 2026
+
+ +-------------------------------------------------+
+ |                                                 |
+ |      CCC   AA    SSS  TTTTT  EEEEE  PPPP        |
+ |     C     A  A  S       T    E      P   P       |
+ |     C     AAAA   SS     T    EEE    PPPP        |
+ |     C     A  A     S    T    E      P           |
+ |      CCC  A  A  SSS     T    EEEEE  P           |
+ |                                                 |
+ +-------------------------------------------------+
+ |                                                 |
+ | Welcome to Materials Studio CASTEP version 8.0  |
+ | Ab Initio Total Energy Program                  |
+ |                                                 |
+ | Authors:                                        |
+ | M. Segall, M. Probert, C. Pickard, P. Hasnip,   |
+ | S. Clark, K. Refson, J. R. Yates, M. Payne      |
+ |                                                 |
+ | Contributors:                                   |
+ | P. Lindan, P. Haynes, J. White, V. Milman,      |
+ | N. Govind, M. Gibson, P. Tulip, V. Cocula,      |
+ | B. Montanari, D. Quigley, M. Glover,            |
+ | L. Bernasconi, A. Perlov, M. Plummer,           |
+ | E. McNellis, J. Meyer, J. Gale, D. Jochym       |
+ | J. Aarons, B. Walker, R. Gillen, D. Jones       |
+ | T. Green                                        |
+ |                                                 |
+ | Copyright (c) 2000 - 2014                       |
+ |                                                 |
+ | Please cite                                     |
+ |                                                 |
+ |     "First principles methods using CASTEP"     |
+ |                                                 |
+ |         Zeitschrift fuer Kristallographie       |
+ |           220(5-6) pp. 567-570 (2005)           |
+ |                                                 |
+ | S. J. Clark, M. D. Segall, C. J. Pickard,       |
+ | P. J. Hasnip, M. J. Probert, K. Refson,         |
+ | M. C. Payne                                     |
+ |                                                 |
+ |       in all publications arising from          |
+ |              your use of CASTEP                 |
+ |                                                 |
+ +-------------------------------------------------+
+ 
+ 
+ This version was compiled for i686-windows-msvc2008 on Dec 04 2014
+ Code version:    6546
+ Intel(R) Math Kernel Library Version 11.1.2 
+ Fundamental constants values: CODATA 2010
+ 
+License checkout of MS_castep successful
+ 
+Reading continuation data from model file Ge_Band.check
+ 
+ Pseudo atomic calculation performed for Ge 4s2 4p2
+ 
+ Converged in 17 iterations to a total energy of -100.7475 eV
+ 
+Initialising basis set for model.
+Reinitialising basis set for current geometry.
+Continuing from previous run with ground state wavefunction.
+Continuing from previous run with ground state density.
+ Info: COMMENT modified from Ge bulk HSE06 electronic structure to Ge bulk HSE06 bands L-Gamma-X
+ Info: BS_EIGENVALUE_TOL modified from    0.1000000000000000E-05 eV to    0.1000000000000000E-04 eV
+ Calculation not parallelised.
+
+ ************************************ Title ************************************
+ Ge bulk HSE06 bands L-Gamma-X
+
+ ***************************** General Parameters ******************************
+  
+ output verbosity                               : normal  (1)
+ continuing from                                : Ge_Band.check
+ write checkpoint data to                       : Ge_Band.check
+ type of calculation                            : band structure
+ stress calculation                             : off
+ density difference calculation                 : off
+ electron localisation func (ELF) calculation   : off
+ Hirshfeld analysis                             : off
+ unlimited duration calculation
+ timing information                             : on
+ memory usage estimate                          : on
+ write final potential to formatted file        : off
+ write final density to formatted file          : off
+ write BibTeX reference list                    : on
+ checkpoint writing                             : both castep_bin and check files
+  
+ output         length unit                     : A
+ output           mass unit                     : amu
+ output           time unit                     : ps
+ output         charge unit                     : e
+ output           spin unit                     : hbar/2
+ output         energy unit                     : eV
+ output          force unit                     : eV/A
+ output       velocity unit                     : A/ps
+ output       pressure unit                     : GPa
+ output     inv_length unit                     : 1/A
+ output      frequency unit                     : cm-1
+ output force constant unit                     : eV/A**2
+ output         volume unit                     : A**3
+ output   IR intensity unit                     : (D/A)**2/amu
+ output         dipole unit                     : D
+ output         efield unit                     : eV/A/e
+ output        entropy unit                     : J/mol/K
+  
+ wavefunctions paging                           : none
+ random number generator seed                   :  130230850
+ data distribution                              : optimal for this architecture
+ optimization strategy                          : balance speed and memory
+
+ *********************** Exchange-Correlation Parameters ***********************
+  
+ using functional                               : hybrid HSE06
+ with screening length (omega)                  :     0.2079   1/A
+      and sHF fraction (alpha)                  :     0.2500
+ k-screen function                              : Error function
+ k-screen averaging scheme                      : none - use natural jellium density
+ k-screening update                             : off
+ Divergence correction                          : off
+ relativistic treatment                         : Koelling-Harmon
+ DFT+D: Semi-empirical dispersion correction    : off
+
+ ************************* Pseudopotential Parameters **************************
+  
+ pseudopotential representation                 : reciprocal space
+ <beta|phi> representation                      : reciprocal space
+
+ **************************** Basis Set Parameters *****************************
+  
+ plane wave basis set cut-off                   :   550.0000   eV
+ size of standard grid                          :     1.7500
+ size of   fine   grid                          :     2.1000
+ size of   fine   gmax                          :    25.2313   1/A
+ largest prime factor in FFT                    :          5
+ finite basis set correction                    : none
+
+ **************************** Electronic Parameters ****************************
+  
+ number of  electrons                           :  8.000    
+ net charge of system                           :  0.000    
+ net spin   of system                           :  0.000    
+ number of  up  spins                           :  4.000    
+ number of down spins                           :  4.000    
+ treating system as non-spin-polarized
+ number of bands                                :          4
+ electron temperature                           :     0.0000   K
+
+ ********************* Electronic Minimization Parameters **********************
+  
+ Method: Treating system as non-metallic,
+         and number of  SD  steps               :          1
+         and number of  CG  steps               :          4
+  
+ total energy / atom convergence tol.           : 0.1000E-05   eV
+ max force / atom convergence tol.              : ignored
+ convergence tolerance window                   :          3   cycles
+ max. number of SCF cycles                      :        100
+ periodic dipole correction                     : NONE
+
+ ************************** Band Structure Parameters **************************
+  
+ max. number of iterations                      :         60
+ max. CG steps in BS calc                       :         25
+ number of bands / k-point                      :          8
+ band convergence tolerance                     : 0.1000E-04   eV
+ write orbitals file                            : on
+
+ *******************************************************************************
+  
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)                      Reciprocal Lattice(1/A)
+   0.0000000   2.8690172   2.8690172       -1.0950065   1.0950065   1.0950065
+   2.8690172   0.0000000   2.8690172        1.0950065  -1.0950065   1.0950065
+   2.8690172   2.8690172   0.0000000        1.0950065   1.0950065  -1.0950065
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    4.057403          alpha =   60.000000
+                    b =    4.057403          beta  =   60.000000
+                    c =    4.057403          gamma =   60.000000
+ 
+                       Current cell volume =   47.231253       A**3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+                         Total number of ions in cell =    2
+                      Total number of species in cell =    1
+                        Max number of any one species =    2
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element    Atom        Fractional coordinates of atoms  x
+            x            Number           u          v          w      x
+            x----------------------------------------------------------x
+            x  Ge           1         0.000000   0.000000   0.000000   x 
+            x  Ge           2         0.250000   0.250000   0.250000   x 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+                         No user defined ionic velocities
+ 
+                           -------------------------------
+                                   Details of Species
+                           -------------------------------
+ 
+                               Mass of species in AMU
+                                    Ge   72.6100000
+ 
+                          Electric Quadrupole Moment (Barn)
+                                    Ge   -0.1730000 Isotope 73
+ 
+                          Files used for pseudopotentials:
+                                    Ge Ge_00PBE_OP.recpot
+ 
+                           -------------------------------
+                              k-Points For BZ Sampling
+                           -------------------------------
+                       MP grid size for SCF calculation is  4  4  4
+                            with an offset of   0.000  0.000  0.000
+                       Number of kpoints used =            10
+ 
+                           -------------------------------
+                               Symmetry and Constraints
+                           -------------------------------
+ 
+                      Maximum deviation from symmetry = 0.637050E-15     ANG
+ 
+                      Number of symmetry operations   =          48
+                      Number of ionic constraints     =           3
+                      Point group of crystal =    32: Oh, m-3m, 4/m -3 2/m
+                      Space group of crystal =   227: Fd-3m, F 4d 2 3 -1d
+ 
+             Set iprint > 1 for details on symmetry rotations/translations
+ 
+                         Centre of mass is constrained
+             Set iprint > 1 for details of linear ionic constraints
+ 
+                         Number of cell constraints= 5
+                         Cell constraints are:  1 1 1 0 0 0
+ 
+                         External pressure/stress (GPa)
+                          0.00000   0.00000   0.00000
+                                    0.00000   0.00000
+                                              0.00000
+  
++---------------- MEMORY AND SCRATCH DISK ESTIMATES PER PROCESS --------------+
+|                                                     Memory          Disk    |
+| Model and support data                               20.6 MB         0.0 MB |
+| Band structure calculation requirements               3.8 MB         0.0 MB |
+| Non-local exact exchange data                       284.0 MB         0.0 MB |
+|                                               ----------------------------- |
+| Approx. total storage required per process          308.4 MB         0.0 MB |
+|                                                                             |
+| Requirements will fluctuate during execution and may exceed these estimates |
++-----------------------------------------------------------------------------+
+  =====================================================================
+  +  Fermi energy for spin-degenerate system:    -2.36197 eV          +
+  +                                                                   +
+  +       B A N D   S T R U C T U R E   C A L C U L A T I O N         +
+  +      (General k-point calculation - complex wavefunctions)        +
+  +                                                                   +
+  + ================================================================= +
+  +                                                                   +
+  +     Band Structure Calculation: Progress report on root process   +
+  +                                                                   +
+  +   There are    5 BS k-points. Root process contains    5 of them. +
+  +                                                                   +
+  +   Spin= 1 of  1, K-point=   1 of    5 completed, Time:    25.89s. +
+  +   Spin= 1 of  1, K-point=   2 of    5 completed, Time:    23.92s. +
+  +   Spin= 1 of  1, K-point=   3 of    5 completed, Time:    26.48s. +
+  +   Spin= 1 of  1, K-point=   4 of    5 completed, Time:    23.62s. +
+  +   Spin= 1 of  1, K-point=   5 of    5 completed, Time:    23.77s. +
+  +   Finished BS calculation on root process (waiting for others).   +
+  +                                                                   +
+  + ================================================================= +
+  +                       Electronic energies                         +
+  +                       -------------------                         +
+  +                                                                   +
+  +   Band number   Energy in eV                                      +
+  + ================================================================= +
+  +                                                                   +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    1 (  0.433333  0.000000  0.433333) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -12.303543                                       +
+  +           2      -10.197708                                       +
+  +           3       -5.152011                                       +
+  +           4       -5.110723                                       +
+  +           5       -0.926162                                       +
+  +           6       -0.365372                                       +
+  +           7        7.763823                                       +
+  +           8        7.776668                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    2 (  0.450000  0.000000  0.450000) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -12.064313                                       +
+  +           2      -10.483040                                       +
+  +           3       -5.186902                                       +
+  +           4       -5.145779                                       +
+  +           5       -0.899576                                       +
+  +           6       -0.477813                                       +
+  +           7        7.991531                                       +
+  +           8        8.005501                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    3 (  0.466667  0.000000  0.466667) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -11.817975                                       +
+  +           2      -10.762421                                       +
+  +           3       -5.211952                                       +
+  +           4       -5.170945                                       +
+  +           5       -0.861108                                       +
+  +           6       -0.577884                                       +
+  +           7        8.175040                                       +
+  +           8        8.190034                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    4 (  0.483333  0.000000  0.483333) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -11.564463                                       +
+  +           2      -11.035466                                       +
+  +           3       -5.226903                                       +
+  +           4       -5.185967                                       +
+  +           5       -0.811523                                       +
+  +           6       -0.664405                                       +
+  +           7        8.296575                                       +
+  +           8        8.312337                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    5 (  0.500000  0.000000  0.500000) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -11.323161                                       +
+  +           2      -11.283382                                       +
+  +           3       -5.231915                                       +
+  +           4       -5.191004                                       +
+  +           5       -0.767189                                       +
+  +           6       -0.721092                                       +
+  +           7        8.339430                                       +
+  +           8        8.355467                                       +
+  =====================================================================
+
+Writing model to Ge_Band.orbitals
+ 
+ ***************** Symmetrised Forces *****************
+ *                                                    *
+ *            Cartesian components (eV/A)             *
+ * -------------------------------------------------- *
+ *                   x            y            z      *
+ *                                                    *
+ * Ge        1      0.00000      0.00000     -0.00000 *
+ * Ge        2     -0.00000      0.00000      0.00000 *
+ *                                                    *
+ ******************************************************
+
+Writing analysis data to Ge_Band.castep_bin
+
+Writing model to Ge_Band.check
+ 
+ A BibTeX formatted list of references used in this run has been written to 
+ Ge_Band.bib
+ 
+Initialisation time =      4.88 s
+Calculation time    =    135.52 s
+Finalisation time   =      0.08 s
+Total time          =    140.47 s

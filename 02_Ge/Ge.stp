@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Project>
+  <Version>8.0</Version>
+  <Reference>{0C8C8F2B-C882-4DDF-B0DE-3295D653A49C}</Reference>
+  <DocumentManager>
+    <Document>
+      <ID>{7BFF6F58-EEB4-41DB-80E8-9A0066111229}</ID>
+      <Paths>1</Paths>
+      <URL>.\Ge.xsd</URL>
+      <Property>
+        <Name>Visible</Name>
+        <Type>11</Type>
+        <Value>-1</Value>
+      </Property>
+    </Document>
+    <Document>
+      <ID>{80DD42B7-71EB-43DF-873D-2C0A8DC1DF94}</ID>
+      <Paths>1</Paths>
+      <URL>.\Ge_bulk_initial.xsd</URL>
+      <Property>
+        <Name>Visible</Name>
+        <Type>11</Type>
+        <Value>-1</Value>
+      </Property>
+    </Document>
+    
+    
+    <Document>
+      <ID>{A2BF0816-1746-45CE-9C29-6D8C21568EDB}</ID>
+      <Paths>1</Paths>
+      <URL>.\01_Geometry_Optimization\Ge.bib</URL>
+    </Document>
+    <Document>
+      <ID>{C7AB723D-DE59-477D-9103-F406E79A019E}</ID>
+      <Paths>1</Paths>
+      <URL>.\01_Geometry_Optimization\Ge.castep</URL>
+    </Document>
+    <Document>
+      <ID>{2FFCC4BC-FC30-432F-8D00-72C614882D47}</ID>
+      <Paths>1</Paths>
+      <URL>.\01_Geometry_Optimization\Ge.param</URL>
+    </Document>
+    <Document>
+      <ID>{D828862E-7473-487F-88AE-03DFD109C269}</ID>
+      <Paths>1</Paths>
+      <URL>.\01_Geometry_Optimization\Ge_00PBE.usp</URL>
+    </Document>
+    <Document>
+      <ID>{8F8B40DD-692A-4EDD-A1C3-AC10D6D3675A}</ID>
+      <Paths>1</Paths>
+      <URL>.\Ge_bulk_optimized.xsd</URL>
+      <Property>
+        <Name>Visible</Name>
+        <Type>11</Type>
+        <Value>-1</Value>
+      </Property>
+    </Document>
+    <Document>
+      <ID>{054072AE-2A06-47D2-8746-CAF23B5F08BA}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge PBE Band and DOS.xcd</URL>
+    </Document>
+    <Document>
+      <ID>{CB5319D2-1D6B-47F7-BA54-91215E60FF8B}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_00PBE.usp</URL>
+    </Document>
+    <Document>
+      <ID>{E8393D96-4136-4638-8CEA-15245F6B1E2D}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_Band.bib</URL>
+    </Document>
+    <Document>
+      <ID>{9D2AD75F-0F75-4F6B-9787-6D527E6140DF}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_Band.castep</URL>
+    </Document>
+    <Document>
+      <ID>{59B4B448-5885-4B32-B67B-FCAEB117BFBD}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_Band.param</URL>
+    </Document>
+    <Document>
+      <ID>{41363644-E18B-4BDD-8665-C0CB9B091615}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_DOS.bib</URL>
+    </Document>
+    <Document>
+      <ID>{9A83C913-DD54-4A43-9D3C-19AD4F7332D5}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_DOS.castep</URL>
+    </Document>
+    <Document>
+      <ID>{3E5B4B98-FA28-4496-A765-00BCCA34B0CE}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_DOS.param</URL>
+    </Document>
+    <Document>
+      <ID>{C86D19B7-A6B9-47A2-ABFB-7ED6B68B0144}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_PBE_band_LGX.csv</URL>
+    </Document>
+    <Document>
+      <ID>{9FC3F5F0-AB13-40A7-ABB8-639F948EF5B2}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_PBE_total_DOS.csv</URL>
+    </Document>
+    <Document>
+      <ID>{BE2DB0F5-C3C4-4121-BE8E-D2F9FD9BBBF5}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_SCF.bib</URL>
+    </Document>
+    <Document>
+      <ID>{43940CFF-5CFB-4CB9-860D-122DD7903382}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_SCF.castep</URL>
+    </Document>
+    <Document>
+      <ID>{DCA094C8-13C1-45B0-A862-43A527212031}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\Ge_SCF.param</URL>
+    </Document>
+    <Document>
+      <ID>{790874FC-26F0-4C86-8A01-01D894381EBF}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\HSE06\Ge HSE06 Band Structure.xcd</URL>
+    </Document>
+    <Document>
+      <ID>{9F97A7D1-07E9-417D-9ADD-2C4B945BF90C}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\HSE06\Ge_00PBE_OP.recpot</URL>
+    </Document>
+    <Document>
+      <ID>{C66C87DB-B1F5-4361-8DA5-94D634865E75}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\HSE06\Ge_Band_DOS_Results.txt</URL>
+    </Document>
+    <Document>
+      <ID>{B4E06886-D5D3-443A-A12E-B1792A889018}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\HSE06\Ge_HSE06_assembled.bands</URL>
+    </Document>
+    <Document>
+      <ID>{4937053A-6218-49EC-B6C9-4726F8CA8674}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\HSE06\Ge_HSE06_band_LGX.csv</URL>
+    </Document>
+    <Document>
+      <ID>{D78AA403-64EB-4EDF-BABB-5DBE2D3CD471}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\HSE06\Ge_SCF.castep</URL>
+    </Document>
+    <Document>
+      <ID>{D49C0C5E-3CCC-49A4-ACCD-956196B8AC1F}</ID>
+      <Paths>1</Paths>
+      <URL>.\02_Band_DOS_PBE\HSE06\Ge_SCF.param</URL>
+    </Document>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Document>
+      <ID>{B14B4F18-A4B8-4E79-B918-9551F26E073E}</ID>
+      <Paths>1</Paths>
+      <URL>.\03_Effective_Mass\Ge_Band_Edge_Fit_Data.csv</URL>
+    </Document>
+    <Document>
+      <ID>{0C3BB2BC-B04B-481B-89D0-FAAA0BE9BCB7}</ID>
+      <Paths>1</Paths>
+      <URL>.\03_Effective_Mass\Ge_Transport_Results.txt</URL>
+    </Document>
+    
+    
+    
+    
+    
+    
+    <Document>
+      <ID>{AD5C9964-C691-47C2-895E-98A7319A57BB}</ID>
+      <Paths>1</Paths>
+      <URL>.\03_Effective_Mass\HSE06\L_Longitudinal\Ge_Mass.castep</URL>
+    </Document>
+    <Document>
+      <ID>{02F56A26-BB2C-455B-A266-F705D4816F5A}</ID>
+      <Paths>1</Paths>
+      <URL>.\03_Effective_Mass\HSE06\L_Longitudinal\Ge_Mass.param</URL>
+    </Document>
+    <Document>
+      <ID>{CDB4F799-B5AD-47E6-BC96-90119C5672F1}</ID>
+      <Paths>1</Paths>
+      <URL>.\03_Effective_Mass\HSE06\L_Transverse\Ge_Mass.castep</URL>
+    </Document>
+    <Document>
+      <ID>{D7F80324-36FB-4A62-B958-82F4E17981C1}</ID>
+      <Paths>1</Paths>
+      <URL>.\03_Effective_Mass\HSE06\L_Transverse\Ge_Mass.param</URL>
+    </Document>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <Document>
+      <ID>{489CBEFE-B5B9-4FB6-BBE0-17AAB64CC555}</ID>
+      <Paths>1</Paths>
+      <URL>.\03_Effective_Mass\transport_fit.py</URL>
+    </Document>
+  <Document><ID>{9FECF9B6-7FA1-40D2-AF0A-E667DBA77D22}</ID><Paths>1</Paths><URL>.\02_Band_DOS_PBE\HSE06\Gap_Convergence\锗_禁带宽度_300K复核.md</URL></Document><Document><ID>{9345B37A-611D-4418-86DE-D220F9D5487E}</ID><Paths>1</Paths><URL>.\03_Effective_Mass\Transport_Recheck\Ge_Transport_Recheck.md</URL></Document><Document><ID>{84C9EB89-A19B-4553-9F40-873AF3F3483C}</ID><Paths>1</Paths><URL>.\03_Effective_Mass\Transport_Recheck\transport_recheck.py</URL></Document></DocumentManager>
+  <ViewRegistry>
+    <Frame>
+      <Active>false</Active>
+      <Left>1015</Left>
+      <Top>0</Top>
+      <Width>1015</Width>
+      <Height>1104</Height>
+      <Maximized>false</Maximized>
+      <Minimized>false</Minimized>
+      <View>
+        <Active>true</Active>
+        <DocumentID>{054072AE-2A06-47D2-8746-CAF23B5F08BA}</DocumentID>
+        <Type>MaterialsStudio.SMUIVChartViewer.ChartViewer,SMUIVChartViewer</Type>
+      </View>
+    </Frame>
+    <Frame>
+      <Active>true</Active>
+      <Left>208</Left>
+      <Top>208</Top>
+      <Width>1144</Width>
+      <Height>481</Height>
+      <Maximized>true</Maximized>
+      <Minimized>false</Minimized>
+      <View>
+        <Active>true</Active>
+        <DocumentID>{790874FC-26F0-4C86-8A01-01D894381EBF}</DocumentID>
+        <Type>MaterialsStudio.SMUIVChartViewer.ChartViewer,SMUIVChartViewer</Type>
+      </View>
+    </Frame>
+  </ViewRegistry>
+  <DocumentEventManager>
+  </DocumentEventManager>
+</Project>

@@ -1,0 +1,746 @@
+ Job started on host LiZhiqiu
+ at Sat Nov 28 23:29:37 2026
+
+ +-------------------------------------------------+
+ |                                                 |
+ |      CCC   AA    SSS  TTTTT  EEEEE  PPPP        |
+ |     C     A  A  S       T    E      P   P       |
+ |     C     AAAA   SS     T    EEE    PPPP        |
+ |     C     A  A     S    T    E      P           |
+ |      CCC  A  A  SSS     T    EEEEE  P           |
+ |                                                 |
+ +-------------------------------------------------+
+ |                                                 |
+ | Welcome to Materials Studio CASTEP version 8.0  |
+ | Ab Initio Total Energy Program                  |
+ |                                                 |
+ | Authors:                                        |
+ | M. Segall, M. Probert, C. Pickard, P. Hasnip,   |
+ | S. Clark, K. Refson, J. R. Yates, M. Payne      |
+ |                                                 |
+ | Contributors:                                   |
+ | P. Lindan, P. Haynes, J. White, V. Milman,      |
+ | N. Govind, M. Gibson, P. Tulip, V. Cocula,      |
+ | B. Montanari, D. Quigley, M. Glover,            |
+ | L. Bernasconi, A. Perlov, M. Plummer,           |
+ | E. McNellis, J. Meyer, J. Gale, D. Jochym       |
+ | J. Aarons, B. Walker, R. Gillen, D. Jones       |
+ | T. Green                                        |
+ |                                                 |
+ | Copyright (c) 2000 - 2014                       |
+ |                                                 |
+ | Please cite                                     |
+ |                                                 |
+ |     "First principles methods using CASTEP"     |
+ |                                                 |
+ |         Zeitschrift fuer Kristallographie       |
+ |           220(5-6) pp. 567-570 (2005)           |
+ |                                                 |
+ | S. J. Clark, M. D. Segall, C. J. Pickard,       |
+ | P. J. Hasnip, M. J. Probert, K. Refson,         |
+ | M. C. Payne                                     |
+ |                                                 |
+ |       in all publications arising from          |
+ |              your use of CASTEP                 |
+ |                                                 |
+ +-------------------------------------------------+
+ 
+ 
+ This version was compiled for i686-windows-msvc2008 on Dec 04 2014
+ Code version:    6546
+ Intel(R) Math Kernel Library Version 11.1.2 
+ Fundamental constants values: CODATA 2010
+ 
+License checkout of MS_castep successful
+ 
+Reading continuation data from model file GaAs_Mass.check
+ 
+ Pseudo atomic calculation performed for Ga 3d10 4s2 4p1
+ 
+ Converged in 23 iterations to a total energy of -1730.8019 eV
+ 
+ 
+ Pseudo atomic calculation performed for As 3d10 4s2 4p3
+ 
+ Converged in 23 iterations to a total energy of -2461.2974 eV
+ 
+Initialising basis set for model.
+Reinitialising basis set for current geometry.
+Continuing from previous run with ground state wavefunction.
+Continuing from previous run with ground state density.
+ Info: COMMENT modified from GaAs bulk norm-conserving PBE seed electronic structure to GaAs bulk PBE Gamma effective-mass samples
+ Info: BS_EIGENVALUE_TOL modified from    0.1000000000000000E-05 eV to    0.1000000000000000E-04 eV
+ Calculation not parallelised.
+
+ ************************************ Title ************************************
+ GaAs bulk PBE Gamma effective-mass samples
+
+ ***************************** General Parameters ******************************
+  
+ output verbosity                               : normal  (1)
+ continuing from                                : GaAs_Mass.check
+ write checkpoint data to                       : GaAs_Mass.check
+ type of calculation                            : band structure
+ stress calculation                             : off
+ density difference calculation                 : off
+ electron localisation func (ELF) calculation   : off
+ Hirshfeld analysis                             : off
+ unlimited duration calculation
+ timing information                             : on
+ memory usage estimate                          : on
+ write final potential to formatted file        : off
+ write final density to formatted file          : off
+ write BibTeX reference list                    : on
+ checkpoint writing                             : both castep_bin and check files
+  
+ output         length unit                     : A
+ output           mass unit                     : amu
+ output           time unit                     : ps
+ output         charge unit                     : e
+ output           spin unit                     : hbar/2
+ output         energy unit                     : eV
+ output          force unit                     : eV/A
+ output       velocity unit                     : A/ps
+ output       pressure unit                     : GPa
+ output     inv_length unit                     : 1/A
+ output      frequency unit                     : cm-1
+ output force constant unit                     : eV/A**2
+ output         volume unit                     : A**3
+ output   IR intensity unit                     : (D/A)**2/amu
+ output         dipole unit                     : D
+ output         efield unit                     : eV/A/e
+ output        entropy unit                     : J/mol/K
+  
+ wavefunctions paging                           : none
+ random number generator seed                   :  232620522
+ data distribution                              : optimal for this architecture
+ optimization strategy                          : balance speed and memory
+
+ *********************** Exchange-Correlation Parameters ***********************
+  
+ using functional                               : Perdew Burke Ernzerhof
+ Divergence correction                          : off
+ relativistic treatment                         : Koelling-Harmon
+ DFT+D: Semi-empirical dispersion correction    : off
+
+ ************************* Pseudopotential Parameters **************************
+  
+ pseudopotential representation                 : reciprocal space
+ <beta|phi> representation                      : reciprocal space
+
+ **************************** Basis Set Parameters *****************************
+  
+ plane wave basis set cut-off                   :   650.0000   eV
+ size of standard grid                          :     1.7500
+ size of   fine   grid                          :     2.1000
+ size of   fine   gmax                          :    27.4293   1/A
+ largest prime factor in FFT                    :          5
+ finite basis set correction                    : none
+
+ **************************** Electronic Parameters ****************************
+  
+ number of  electrons                           :  28.00    
+ net charge of system                           :  0.000    
+ net spin   of system                           :  0.000    
+ number of  up  spins                           :  14.00    
+ number of down spins                           :  14.00    
+ treating system as non-spin-polarized
+ number of bands                                :         14
+ electron temperature                           :     0.0000   K
+
+ ********************* Electronic Minimization Parameters **********************
+  
+ Method: Treating system as non-metallic,
+         and number of  SD  steps               :          1
+         and number of  CG  steps               :          4
+  
+ total energy / atom convergence tol.           : 0.1000E-05   eV
+ max force / atom convergence tol.              : ignored
+ convergence tolerance window                   :          3   cycles
+ max. number of SCF cycles                      :        100
+ periodic dipole correction                     : NONE
+
+ ************************** Band Structure Parameters **************************
+  
+ max. number of iterations                      :         60
+ max. CG steps in BS calc                       :         25
+ number of bands / k-point                      :         18
+ band convergence tolerance                     : 0.1000E-04   eV
+ write orbitals file                            : on
+
+ *******************************************************************************
+  
+ 
+                           -------------------------------
+                                      Unit Cell
+                           -------------------------------
+        Real Lattice(A)                      Reciprocal Lattice(1/A)
+   0.0000000   2.8266250   2.8266250       -1.1114289   1.1114289   1.1114289
+   2.8266250   0.0000000   2.8266250        1.1114289  -1.1114289   1.1114289
+   2.8266250   2.8266250   0.0000000        1.1114289   1.1114289  -1.1114289
+ 
+                       Lattice parameters(A)       Cell Angles
+                    a =    3.997451          alpha =   60.000000
+                    b =    3.997451          beta  =   60.000000
+                    c =    3.997451          gamma =   60.000000
+ 
+                       Current cell volume =   45.168387       A**3
+ 
+                           -------------------------------
+                                     Cell Contents
+                           -------------------------------
+                         Total number of ions in cell =    2
+                      Total number of species in cell =    2
+                        Max number of any one species =    1
+ 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+            x  Element    Atom        Fractional coordinates of atoms  x
+            x            Number           u          v          w      x
+            x----------------------------------------------------------x
+            x  Ga           1         0.000000   0.000000   0.000000   x 
+            x  As           1         0.250000   0.250000   0.250000   x 
+            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ 
+ 
+                         No user defined ionic velocities
+ 
+                           -------------------------------
+                                   Details of Species
+                           -------------------------------
+ 
+                               Mass of species in AMU
+                                    Ga   69.7230000
+                                    As   74.9216000
+ 
+                          Electric Quadrupole Moment (Barn)
+                                    Ga    0.1070000 Isotope 71
+                                    As    0.3140000 Isotope 75
+ 
+                          Files used for pseudopotentials:
+                                    Ga ga-optlda1.recpot
+                                    As as-optlda1.recpot
+ 
+                           -------------------------------
+                              k-Points For BZ Sampling
+                           -------------------------------
+                       MP grid size for SCF calculation is 10 10 10
+                            with an offset of   0.000  0.000  0.000
+                       Number of kpoints used =           110
+ 
+                           -------------------------------
+                               Symmetry and Constraints
+                           -------------------------------
+ 
+                      Maximum deviation from symmetry = 0.649434E-32     ANG
+ 
+                      Number of symmetry operations   =          24
+                      Number of ionic constraints     =           3
+                      Point group of crystal =    30: Td, -43m, -4 3 m
+                      Space group of crystal =   216: F-43m, F -4 2 3
+ 
+             Set iprint > 1 for details on symmetry rotations/translations
+ 
+                         Centre of mass is constrained
+             Set iprint > 1 for details of linear ionic constraints
+ 
+                         Number of cell constraints= 5
+                         Cell constraints are:  1 1 1 0 0 0
+ 
+                         External pressure/stress (GPa)
+                          0.00000   0.00000   0.00000
+                                    0.00000   0.00000
+                                              0.00000
+  
++---------------- MEMORY AND SCRATCH DISK ESTIMATES PER PROCESS --------------+
+|                                                     Memory          Disk    |
+| Model and support data                               32.6 MB         0.0 MB |
+| Band structure calculation requirements              28.1 MB         0.0 MB |
+|                                               ----------------------------- |
+| Approx. total storage required per process           60.7 MB         0.0 MB |
+|                                                                             |
+| Requirements will fluctuate during execution and may exceed these estimates |
++-----------------------------------------------------------------------------+
+  =====================================================================
+  +  Fermi energy for spin-degenerate system:    -3.01088 eV          +
+  +                                                                   +
+  +       B A N D   S T R U C T U R E   C A L C U L A T I O N         +
+  +      (General k-point calculation - complex wavefunctions)        +
+  +                                                                   +
+  + ================================================================= +
+  +                                                                   +
+  +     Band Structure Calculation: Progress report on root process   +
+  +                                                                   +
+  +   There are   19 BS k-points. Root process contains   19 of them. +
+  +                                                                   +
+  +   Spin= 1 of  1, K-point=   1 of   19 completed, Time:     0.41s. +
+  +   Spin= 1 of  1, K-point=   2 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=   3 of   19 completed, Time:     0.38s. +
+  +   Spin= 1 of  1, K-point=   4 of   19 completed, Time:     0.39s. +
+  +   Spin= 1 of  1, K-point=   5 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=   6 of   19 completed, Time:     0.34s. +
+  +   Spin= 1 of  1, K-point=   7 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=   8 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=   9 of   19 completed, Time:     0.34s. +
+  +   Spin= 1 of  1, K-point=  10 of   19 completed, Time:     0.34s. +
+  +   Spin= 1 of  1, K-point=  11 of   19 completed, Time:     0.38s. +
+  +   Spin= 1 of  1, K-point=  12 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=  13 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=  14 of   19 completed, Time:     0.34s. +
+  +   Spin= 1 of  1, K-point=  15 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=  16 of   19 completed, Time:     0.38s. +
+  +   Spin= 1 of  1, K-point=  17 of   19 completed, Time:     0.36s. +
+  +   Spin= 1 of  1, K-point=  18 of   19 completed, Time:     0.38s. +
+  +   Spin= 1 of  1, K-point=  19 of   19 completed, Time:     0.36s. +
+  +   Finished BS calculation on root process (waiting for others).   +
+  +                                                                   +
+  + ================================================================= +
+  +                       Electronic energies                         +
+  +                       -------------------                         +
+  +                                                                   +
+  +   Band number   Energy in eV                                      +
+  + ================================================================= +
+  +                                                                   +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    1 (  0.000000  0.000000  0.000000) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284620                                       +
+  +           2      -40.284620                                       +
+  +           3      -40.284619                                       +
+  +           4      -40.272977                                       +
+  +           5      -40.272977                                       +
+  +           6      -19.266751                                       +
+  +           7      -19.266749                                       +
+  +           8      -19.266748                                       +
+  +           9      -19.197284                                       +
+  +          10      -19.197283                                       +
+  +          11      -15.546233                                       +
+  +          12       -2.965233                                       +
+  +          13       -2.965231                                       +
+  +          14       -2.965225                                       +
+  +          15       -2.013358                                       +
+  +          16        0.990922                                       +
+  +          17        0.990924                                       +
+  +          18        0.990927                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    2 (  0.000000  0.002249  0.002249) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284619                                       +
+  +           2      -40.284618                                       +
+  +           3      -40.284617                                       +
+  +           4      -40.272977                                       +
+  +           5      -40.272975                                       +
+  +           6      -19.266753                                       +
+  +           7      -19.266747                                       +
+  +           8      -19.266747                                       +
+  +           9      -19.197283                                       +
+  +          10      -19.197282                                       +
+  +          11      -15.546155                                       +
+  +          12       -2.966960                                       +
+  +          13       -2.965525                                       +
+  +          14       -2.965523                                       +
+  +          15       -2.011648                                       +
+  +          16        0.990603                                       +
+  +          17        0.991318                                       +
+  +          18        0.991331                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    3 (  0.000000  0.004499  0.004499) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284617                                       +
+  +           2      -40.284612                                       +
+  +           3      -40.284611                                       +
+  +           4      -40.272974                                       +
+  +           5      -40.272968                                       +
+  +           6      -19.266762                                       +
+  +           7      -19.266736                                       +
+  +           8      -19.266735                                       +
+  +           9      -19.197281                                       +
+  +          10      -19.197280                                       +
+  +          11      -15.545919                                       +
+  +          12       -2.972119                                       +
+  +          13       -2.966409                                       +
+  +          14       -2.966404                                       +
+  +          15       -2.006547                                       +
+  +          16        0.989631                                       +
+  +          17        0.992508                                       +
+  +          18        0.992522                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    4 (  0.000000  0.006748  0.006748) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284613                                       +
+  +           2      -40.284601                                       +
+  +           3      -40.284600                                       +
+  +           4      -40.272970                                       +
+  +           5      -40.272956                                       +
+  +           6      -19.266779                                       +
+  +           7      -19.266720                                       +
+  +           8      -19.266720                                       +
+  +           9      -19.197276                                       +
+  +          10      -19.197275                                       +
+  +          11      -15.545529                                       +
+  +          12       -2.980604                                       +
+  +          13       -2.967878                                       +
+  +          14       -2.967874                                       +
+  +          15       -1.998187                                       +
+  +          16        0.988020                                       +
+  +          17        0.994487                                       +
+  +          18        0.994495                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    5 (  0.000000  0.008997  0.008997) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284609                                       +
+  +           2      -40.284587                                       +
+  +           3      -40.284586                                       +
+  +           4      -40.272964                                       +
+  +           5      -40.272939                                       +
+  +           6      -19.266802                                       +
+  +           7      -19.266697                                       +
+  +           8      -19.266697                                       +
+  +           9      -19.197270                                       +
+  +          10      -19.197268                                       +
+  +          11      -15.544983                                       +
+  +          12       -2.992236                                       +
+  +          13       -2.969929                                       +
+  +          14       -2.969924                                       +
+  +          15       -1.986700                                       +
+  +          16        0.985745                                       +
+  +          17        0.997253                                       +
+  +          18        0.997261                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    6 (  0.000000  0.011247  0.011247) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284602                                       +
+  +           2      -40.284567                                       +
+  +           3      -40.284566                                       +
+  +           4      -40.272957                                       +
+  +           5      -40.272919                                       +
+  +           6      -19.266831                                       +
+  +           7      -19.266668                                       +
+  +           8      -19.266666                                       +
+  +           9      -19.197262                                       +
+  +          10      -19.197259                                       +
+  +          11      -15.544279                                       +
+  +          12       -3.006808                                       +
+  +          13       -2.972565                                       +
+  +          14       -2.972562                                       +
+  +          15       -1.972319                                       +
+  +          16        0.982863                                       +
+  +          17        1.000810                                       +
+  +          18        1.000819                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    7 (  0.000000  0.013496  0.013496) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284595                                       +
+  +           2      -40.284544                                       +
+  +           3      -40.284543                                       +
+  +           4      -40.272948                                       +
+  +           5      -40.272892                                       +
+  +           6      -19.266867                                       +
+  +           7      -19.266631                                       +
+  +           8      -19.266630                                       +
+  +           9      -19.197251                                       +
+  +          10      -19.197246                                       +
+  +          11      -15.543419                                       +
+  +          12       -3.024074                                       +
+  +          13       -2.975776                                       +
+  +          14       -2.975772                                       +
+  +          15       -1.955287                                       +
+  +          16        0.979313                                       +
+  +          17        1.005147                                       +
+  +          18        1.005154                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    8 (  0.001591  0.001591  0.003181) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284619                                       +
+  +           2      -40.284618                                       +
+  +           3      -40.284617                                       +
+  +           4      -40.272976                                       +
+  +           5      -40.272975                                       +
+  +           6      -19.266751                                       +
+  +           7      -19.266748                                       +
+  +           8      -19.266747                                       +
+  +           9      -19.197283                                       +
+  +          10      -19.197282                                       +
+  +          11      -15.546153                                       +
+  +          12       -2.967208                                       +
+  +          13       -2.965524                                       +
+  +          14       -2.965271                                       +
+  +          15       -2.011651                                       +
+  +          16        0.990920                                       +
+  +          17        0.991003                                       +
+  +          18        0.991322                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=    9 (  0.003181  0.003181  0.006362) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284616                                       +
+  +           2      -40.284612                                       +
+  +           3      -40.284611                                       +
+  +           4      -40.272972                                       +
+  +           5      -40.272969                                       +
+  +           6      -19.266755                                       +
+  +           7      -19.266743                                       +
+  +           8      -19.266734                                       +
+  +           9      -19.197281                                       +
+  +          10      -19.197279                                       +
+  +          11      -15.545921                                       +
+  +          12       -2.973118                                       +
+  +          13       -2.966399                                       +
+  +          14       -2.965401                                       +
+  +          15       -2.006565                                       +
+  +          16        0.990914                                       +
+  +          17        0.991235                                       +
+  +          18        0.992511                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   10 (  0.004772  0.004772  0.009543) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284612                                       +
+  +           2      -40.284602                                       +
+  +           3      -40.284601                                       +
+  +           4      -40.272967                                       +
+  +           5      -40.272959                                       +
+  +           6      -19.266763                                       +
+  +           7      -19.266735                                       +
+  +           8      -19.266720                                       +
+  +           9      -19.197276                                       +
+  +          10      -19.197274                                       +
+  +          11      -15.545529                                       +
+  +          12       -2.982811                                       +
+  +          13       -2.967872                                       +
+  +          14       -2.965616                                       +
+  +          15       -1.998226                                       +
+  +          16        0.990892                                       +
+  +          17        0.991625                                       +
+  +          18        0.994493                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   11 (  0.006362  0.006362  0.012724) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284607                                       +
+  +           2      -40.284588                                       +
+  +           3      -40.284586                                       +
+  +           4      -40.272958                                       +
+  +           5      -40.272945                                       +
+  +           6      -19.266775                                       +
+  +           7      -19.266725                                       +
+  +           8      -19.266697                                       +
+  +           9      -19.197270                                       +
+  +          10      -19.197268                                       +
+  +          11      -15.544982                                       +
+  +          12       -2.996107                                       +
+  +          13       -2.969929                                       +
+  +          14       -2.965917                                       +
+  +          15       -1.986844                                       +
+  +          16        0.990847                                       +
+  +          17        0.992167                                       +
+  +          18        0.997266                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   12 (  0.007953  0.007953  0.015905) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284599                                       +
+  +           2      -40.284571                                       +
+  +           3      -40.284567                                       +
+  +           4      -40.272947                                       +
+  +           5      -40.272928                                       +
+  +           6      -19.266788                                       +
+  +           7      -19.266711                                       +
+  +           8      -19.266668                                       +
+  +           9      -19.197262                                       +
+  +          10      -19.197260                                       +
+  +          11      -15.544280                                       +
+  +          12       -3.012742                                       +
+  +          13       -2.972573                                       +
+  +          14       -2.966305                                       +
+  +          15       -1.972668                                       +
+  +          16        0.990812                                       +
+  +          17        0.992859                                       +
+  +          18        1.000839                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   13 (  0.009543  0.009543  0.019086) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284590                                       +
+  +           2      -40.284548                                       +
+  +           3      -40.284544                                       +
+  +           4      -40.272934                                       +
+  +           5      -40.272906                                       +
+  +           6      -19.266806                                       +
+  +           7      -19.266692                                       +
+  +           8      -19.266629                                       +
+  +           9      -19.197252                                       +
+  +          10      -19.197249                                       +
+  +          11      -15.543419                                       +
+  +          12       -3.032440                                       +
+  +          13       -2.975800                                       +
+  +          14       -2.966779                                       +
+  +          15       -1.955956                                       +
+  +          16        0.990765                                       +
+  +          17        0.993711                                       +
+  +          18        1.005194                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   14 (  0.002597  0.002597  0.002597) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284618                                       +
+  +           2      -40.284618                                       +
+  +           3      -40.284618                                       +
+  +           4      -40.272976                                       +
+  +           5      -40.272975                                       +
+  +           6      -19.266750                                       +
+  +           7      -19.266747                                       +
+  +           8      -19.266745                                       +
+  +           9      -19.197283                                       +
+  +          10      -19.197283                                       +
+  +          11      -15.546155                                       +
+  +          12       -2.967296                                       +
+  +          13       -2.965357                                       +
+  +          14       -2.965348                                       +
+  +          15       -2.011645                                       +
+  +          16        0.991030                                       +
+  +          17        0.991108                                       +
+  +          18        0.991113                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   15 (  0.005195  0.005195  0.005195) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284615                                       +
+  +           2      -40.284615                                       +
+  +           3      -40.284611                                       +
+  +           4      -40.272971                                       +
+  +           5      -40.272970                                       +
+  +           6      -19.266753                                       +
+  +           7      -19.266742                                       +
+  +           8      -19.266740                                       +
+  +           9      -19.197280                                       +
+  +          10      -19.197279                                       +
+  +          11      -15.545920                                       +
+  +          12       -2.973450                                       +
+  +          13       -2.965739                                       +
+  +          14       -2.965737                                       +
+  +          15       -2.006572                                       +
+  +          16        0.991333                                       +
+  +          17        0.991659                                       +
+  +          18        0.991669                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   16 (  0.007792  0.007792  0.007792) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284609                                       +
+  +           2      -40.284608                                       +
+  +           3      -40.284598                                       +
+  +           4      -40.272963                                       +
+  +           5      -40.272962                                       +
+  +           6      -19.266757                                       +
+  +           7      -19.266731                                       +
+  +           8      -19.266730                                       +
+  +           9      -19.197276                                       +
+  +          10      -19.197274                                       +
+  +          11      -15.545530                                       +
+  +          12       -2.983552                                       +
+  +          13       -2.966370                                       +
+  +          14       -2.966366                                       +
+  +          15       -1.998247                                       +
+  +          16        0.991851                                       +
+  +          17        0.992579                                       +
+  +          18        0.992586                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   17 (  0.010389  0.010389  0.010389) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284600                                       +
+  +           2      -40.284599                                       +
+  +           3      -40.284582                                       +
+  +           4      -40.272952                                       +
+  +           5      -40.272952                                       +
+  +           6      -19.266765                                       +
+  +           7      -19.266716                                       +
+  +           8      -19.266714                                       +
+  +           9      -19.197270                                       +
+  +          10      -19.197269                                       +
+  +          11      -15.544983                                       +
+  +          12       -2.997401                                       +
+  +          13       -2.967256                                       +
+  +          14       -2.967242                                       +
+  +          15       -1.986899                                       +
+  +          16        0.992561                                       +
+  +          17        0.993864                                       +
+  +          18        0.993875                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   18 (  0.012987  0.012987  0.012987) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284588                                       +
+  +           2      -40.284587                                       +
+  +           3      -40.284560                                       +
+  +           4      -40.272938                                       +
+  +           5      -40.272937                                       +
+  +           6      -19.266772                                       +
+  +           7      -19.266696                                       +
+  +           8      -19.266696                                       +
+  +           9      -19.197261                                       +
+  +          10      -19.197260                                       +
+  +          11      -15.544279                                       +
+  +          12       -3.014730                                       +
+  +          13       -2.968393                                       +
+  +          14       -2.968392                                       +
+  +          15       -1.972784                                       +
+  +          16        0.993491                                       +
+  +          17        0.995505                                       +
+  +          18        0.995508                                       +
+  + ----------------------------------------------------------------- +
+  +  Spin=1 kpt=   19 (  0.015584  0.015584  0.015584) kpt-group=  1  +
+  + ----------------------------------------------------------------- +
+  +                                                                   +
+  +           1      -40.284575                                       +
+  +           2      -40.284574                                       +
+  +           3      -40.284533                                       +
+  +           4      -40.272920                                       +
+  +           5      -40.272920                                       +
+  +           6      -19.266785                                       +
+  +           7      -19.266672                                       +
+  +           8      -19.266670                                       +
+  +           9      -19.197249                                       +
+  +          10      -19.197248                                       +
+  +          11      -15.543415                                       +
+  +          12       -3.035255                                       +
+  +          13       -2.969781                                       +
+  +          14       -2.969771                                       +
+  +          15       -1.956186                                       +
+  +          16        0.994648                                       +
+  +          17        0.997513                                       +
+  +          18        0.997521                                       +
+  =====================================================================
+
+Writing model to GaAs_Mass.orbitals
+ 
+ ***************** Symmetrised Forces *****************
+ *                                                    *
+ *            Cartesian components (eV/A)             *
+ * -------------------------------------------------- *
+ *                   x            y            z      *
+ *                                                    *
+ * Ga        1      0.00000      0.00000      0.00000 *
+ * As        1      0.00000      0.00000     -0.00000 *
+ *                                                    *
+ ******************************************************
+
+Writing analysis data to GaAs_Mass.castep_bin
+
+Writing model to GaAs_Mass.check
+ 
+ A BibTeX formatted list of references used in this run has been written to 
+ GaAs_Mass.bib
+ 
+Initialisation time =      0.23 s
+Calculation time    =      7.05 s
+Finalisation time   =      0.17 s
+Total time          =      7.45 s
